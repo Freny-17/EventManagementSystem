@@ -38,11 +38,11 @@ const TaskManagerHub = () => {
   const [proofFile, setProofFile] = useState(null);
   const [isSubmittingProof, setIsSubmittingProof] = useState(false);
 
-const API_TASKS = 'http://localhost:5000/api/events/tasks'; // Updated to match your route prefix
-const API_LOGS = 'http://localhost:5000/api/events/tasks/logs'; // Updated to match your route prefix
-  const API_EVENTS = 'http://localhost:5000/api/events/my-events'; 
-  const API_SUBTEAMS = 'http://localhost:5000/api/events'; 
-  const API_STAFF = 'http://localhost:5000/api/events/list-staff'; 
+const API_TASKS = `${import.meta.env.VITE_API_URL}/api/events/tasks`;
+const API_LOGS = `${import.meta.env.VITE_API_URL}/api/events/tasks/logs`;
+  const API_EVENTS = `${import.meta.env.VITE_API_URL}/api/events/my-events`;
+  const API_SUBTEAMS = `${import.meta.env.VITE_API_URL}/api/events`;
+  const API_STAFF = `${import.meta.env.VITE_API_URL}/api/events/list-staff`;
  
 
   const getAuthHeaders = () => ({
