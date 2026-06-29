@@ -29,7 +29,7 @@ import EventStaffDashboard from "../view/dashboard/EventStaffDashboard";
 import MainLayout from "../view/layout/MainLayout";
 import StaffEventHub from "../view/pages/eventStaff/StaffEventHub";
 import StaffRegistrationsTab from "../view/pages/eventStaff/tabs/StaffRegistrationsTab";
-import Profile from '../view/pages/profile'; 
+import Profile from '../view/pages/Profile'; 
 import ViewTicket from '../view/pages/user/ViewTicket';
 
 import VerifyEmail from "../view/pages/VerifyEmail";
