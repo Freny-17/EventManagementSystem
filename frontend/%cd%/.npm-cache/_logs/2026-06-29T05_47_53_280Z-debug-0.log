@@ -1,0 +1,1028 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Users\freny\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.10.1
+2 info using node@v20.20.0
+3 silly config load:file:C:\Users\freny\AppData\Roaming\npm\node_modules\npm\npmrc
+4 silly config load:file:D:\MiniProject\SOEMS-Major Project 1\frontend\.npmrc
+5 silly config load:file:C:\Users\freny\.npmrc
+6 silly config load:file:C:\Users\freny\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install"
+9 verbose logfile logs-max:10 dir:D:\MiniProject\SOEMS-Major Project 1\frontend\%cd%\.npm-cache\_logs\2026-06-29T05_47_53_280Z-
+10 verbose logfile D:\MiniProject\SOEMS-Major Project 1\frontend\%cd%\.npm-cache\_logs\2026-06-29T05_47_53_280Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 silly idealTree buildDeps
+14 silly reify moves {}
+15 silly audit bulk request {
+15 silly audit   '@alloc/quick-lru': [ '5.2.0' ],
+15 silly audit   '@babel/code-frame': [ '7.28.6' ],
+15 silly audit   '@babel/compat-data': [ '7.28.6' ],
+15 silly audit   '@babel/core': [ '7.28.6' ],
+15 silly audit   '@babel/generator': [ '7.28.6' ],
+15 silly audit   '@babel/helper-compilation-targets': [ '7.28.6' ],
+15 silly audit   '@babel/helper-globals': [ '7.28.0' ],
+15 silly audit   '@babel/helper-module-imports': [ '7.28.6' ],
+15 silly audit   '@babel/helper-module-transforms': [ '7.28.6' ],
+15 silly audit   '@babel/helper-plugin-utils': [ '7.28.6' ],
+15 silly audit   '@babel/helper-string-parser': [ '7.27.1' ],
+15 silly audit   '@babel/helper-validator-identifier': [ '7.28.5' ],
+15 silly audit   '@babel/helper-validator-option': [ '7.27.1' ],
+15 silly audit   '@babel/helpers': [ '7.28.6' ],
+15 silly audit   '@babel/parser': [ '7.28.6' ],
+15 silly audit   '@babel/plugin-transform-react-jsx-self': [ '7.27.1' ],
+15 silly audit   '@babel/plugin-transform-react-jsx-source': [ '7.27.1' ],
+15 silly audit   '@babel/template': [ '7.28.6' ],
+15 silly audit   '@babel/traverse': [ '7.28.6' ],
+15 silly audit   '@babel/types': [ '7.28.6' ],
+15 silly audit   '@esbuild/aix-ppc64': [ '0.21.5' ],
+15 silly audit   '@esbuild/android-arm': [ '0.21.5' ],
+15 silly audit   '@esbuild/android-arm64': [ '0.21.5' ],
+15 silly audit   '@esbuild/android-x64': [ '0.21.5' ],
+15 silly audit   '@esbuild/darwin-arm64': [ '0.21.5' ],
+15 silly audit   '@esbuild/darwin-x64': [ '0.21.5' ],
+15 silly audit   '@esbuild/freebsd-arm64': [ '0.21.5' ],
+15 silly audit   '@esbuild/freebsd-x64': [ '0.21.5' ],
+15 silly audit   '@esbuild/linux-arm': [ '0.21.5' ],
+15 silly audit   '@esbuild/linux-arm64': [ '0.21.5' ],
+15 silly audit   '@esbuild/linux-ia32': [ '0.21.5' ],
+15 silly audit   '@esbuild/linux-loong64': [ '0.21.5' ],
+15 silly audit   '@esbuild/linux-mips64el': [ '0.21.5' ],
+15 silly audit   '@esbuild/linux-ppc64': [ '0.21.5' ],
+15 silly audit   '@esbuild/linux-riscv64': [ '0.21.5' ],
+15 silly audit   '@esbuild/linux-s390x': [ '0.21.5' ],
+15 silly audit   '@esbuild/linux-x64': [ '0.21.5' ],
+15 silly audit   '@esbuild/netbsd-x64': [ '0.21.5' ],
+15 silly audit   '@esbuild/openbsd-x64': [ '0.21.5' ],
+15 silly audit   '@esbuild/sunos-x64': [ '0.21.5' ],
+15 silly audit   '@esbuild/win32-arm64': [ '0.21.5' ],
+15 silly audit   '@esbuild/win32-ia32': [ '0.21.5' ],
+15 silly audit   '@esbuild/win32-x64': [ '0.21.5' ],
+15 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+15 silly audit   '@jridgewell/remapping': [ '2.3.5' ],
+15 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+15 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+15 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+15 silly audit   '@remix-run/router': [ '1.23.2' ],
+15 silly audit   '@rolldown/pluginutils': [ '1.0.0-beta.27' ],
+15 silly audit   '@rollup/rollup-android-arm-eabi': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-android-arm64': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-darwin-arm64': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-darwin-x64': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-freebsd-arm64': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-freebsd-x64': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-linux-arm-gnueabihf': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-linux-arm-musleabihf': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-linux-arm64-gnu': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-linux-arm64-musl': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-linux-loong64-gnu': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-linux-loong64-musl': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-linux-ppc64-gnu': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-linux-ppc64-musl': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-linux-riscv64-gnu': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-linux-riscv64-musl': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-linux-s390x-gnu': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-linux-x64-gnu': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-linux-x64-musl': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-openbsd-x64': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-openharmony-arm64': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-win32-arm64-msvc': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-win32-ia32-msvc': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-win32-x64-gnu': [ '4.57.1' ],
+15 silly audit   '@rollup/rollup-win32-x64-msvc': [ '4.57.1' ],
+15 silly audit   '@tailwindcss/node': [ '4.2.0' ],
+15 silly audit   '@tailwindcss/oxide': [ '4.2.0' ],
+15 silly audit   '@tailwindcss/oxide-android-arm64': [ '4.2.0' ],
+15 silly audit   '@tailwindcss/oxide-darwin-arm64': [ '4.2.0' ],
+15 silly audit   '@tailwindcss/oxide-darwin-x64': [ '4.2.0' ],
+15 silly audit   '@tailwindcss/oxide-freebsd-x64': [ '4.2.0' ],
+15 silly audit   '@tailwindcss/oxide-linux-arm-gnueabihf': [ '4.2.0' ],
+15 silly audit   '@tailwindcss/oxide-linux-arm64-gnu': [ '4.2.0' ],
+15 silly audit   '@tailwindcss/oxide-linux-arm64-musl': [ '4.2.0' ],
+15 silly audit   '@tailwindcss/oxide-linux-x64-gnu': [ '4.2.0' ],
+15 silly audit   '@tailwindcss/oxide-linux-x64-musl': [ '4.2.0' ],
+15 silly audit   '@tailwindcss/oxide-wasm32-wasi': [ '4.2.0' ],
+15 silly audit   '@tailwindcss/oxide-win32-arm64-msvc': [ '4.2.0' ],
+15 silly audit   '@tailwindcss/oxide-win32-x64-msvc': [ '4.2.0' ],
+15 silly audit   '@tailwindcss/postcss': [ '4.2.0' ],
+15 silly audit   '@types/babel__core': [ '7.20.5' ],
+15 silly audit   '@types/babel__generator': [ '7.27.0' ],
+15 silly audit   '@types/babel__template': [ '7.4.4' ],
+15 silly audit   '@types/babel__traverse': [ '7.28.0' ],
+15 silly audit   '@types/estree': [ '1.0.8' ],
+15 silly audit   '@vitejs/plugin-react': [ '4.7.0' ],
+15 silly audit   asynckit: [ '0.4.0' ],
+15 silly audit   autoprefixer: [ '10.4.24' ],
+15 silly audit   axios: [ '1.13.4' ],
+15 silly audit   'baseline-browser-mapping': [ '2.9.19' ],
+15 silly audit   browserslist: [ '4.28.1' ],
+15 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+15 silly audit   'caniuse-lite': [ '1.0.30001766' ],
+15 silly audit   'combined-stream': [ '1.0.8' ],
+15 silly audit   'convert-source-map': [ '2.0.0' ],
+15 silly audit   csstype: [ '3.2.3' ],
+15 silly audit   debug: [ '4.4.3' ],
+15 silly audit   'delayed-stream': [ '1.0.0' ],
+15 silly audit   'detect-libc': [ '2.1.2' ],
+15 silly audit   'dunder-proto': [ '1.0.1' ],
+15 silly audit   'electron-to-chromium': [ '1.5.283' ],
+15 silly audit   'enhanced-resolve': [ '5.19.0' ],
+15 silly audit   'es-define-property': [ '1.0.1' ],
+15 silly audit   'es-errors': [ '1.3.0' ],
+15 silly audit   'es-object-atoms': [ '1.1.1' ],
+15 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+15 silly audit   esbuild: [ '0.21.5' ],
+15 silly audit   escalade: [ '3.2.0' ],
+15 silly audit   'follow-redirects': [ '1.15.11' ],
+15 silly audit   'form-data': [ '4.0.5' ],
+15 silly audit   'fraction.js': [ '5.3.4' ],
+15 silly audit   fsevents: [ '2.3.3' ],
+15 silly audit   'function-bind': [ '1.1.2' ],
+15 silly audit   gensync: [ '1.0.0-beta.2' ],
+15 silly audit   'get-intrinsic': [ '1.3.0' ],
+15 silly audit   'get-proto': [ '1.0.1' ],
+15 silly audit   goober: [ '2.1.18' ],
+15 silly audit   gopd: [ '1.2.0' ],
+15 silly audit   'graceful-fs': [ '4.2.11' ],
+15 silly audit   'has-symbols': [ '1.1.0' ],
+15 silly audit   'has-tostringtag': [ '1.0.2' ],
+15 silly audit   hasown: [ '2.0.2' ],
+15 silly audit   'html5-qrcode': [ '2.3.8' ],
+15 silly audit   jiti: [ '2.6.1' ],
+15 silly audit   'js-tokens': [ '4.0.0' ],
+15 silly audit   jsesc: [ '3.1.0' ],
+15 silly audit   json5: [ '2.2.3' ],
+15 silly audit   lightningcss: [ '1.31.1' ],
+15 silly audit   'lightningcss-android-arm64': [ '1.31.1' ],
+15 silly audit   'lightningcss-darwin-arm64': [ '1.31.1' ],
+15 silly audit   'lightningcss-darwin-x64': [ '1.31.1' ],
+15 silly audit   'lightningcss-freebsd-x64': [ '1.31.1' ],
+15 silly audit   'lightningcss-linux-arm-gnueabihf': [ '1.31.1' ],
+15 silly audit   'lightningcss-linux-arm64-gnu': [ '1.31.1' ],
+15 silly audit   'lightningcss-linux-arm64-musl': [ '1.31.1' ],
+15 silly audit   'lightningcss-linux-x64-gnu': [ '1.31.1' ],
+15 silly audit   'lightningcss-linux-x64-musl': [ '1.31.1' ],
+15 silly audit   'lightningcss-win32-arm64-msvc': [ '1.31.1' ],
+15 silly audit   'lightningcss-win32-x64-msvc': [ '1.31.1' ],
+15 silly audit   'loose-envify': [ '1.4.0' ],
+15 silly audit   'lru-cache': [ '5.1.1' ],
+15 silly audit   'magic-string': [ '0.30.21' ],
+15 silly audit   'math-intrinsics': [ '1.1.0' ],
+15 silly audit   'mime-db': [ '1.52.0' ],
+15 silly audit   'mime-types': [ '2.1.35' ],
+15 silly audit   ms: [ '2.1.3' ],
+15 silly audit   nanoid: [ '3.3.11' ],
+15 silly audit   'node-releases': [ '2.0.27' ],
+15 silly audit   picocolors: [ '1.1.1' ],
+15 silly audit   postcss: [ '8.5.6' ],
+15 silly audit   'postcss-value-parser': [ '4.2.0' ],
+15 silly audit   'proxy-from-env': [ '1.1.0' ],
+15 silly audit   'qrcode.react': [ '4.2.0' ],
+15 silly audit   react: [ '18.3.1' ],
+15 silly audit   'react-dom': [ '18.3.1' ],
+15 silly audit   'react-hot-toast': [ '2.6.0' ],
+15 silly audit   'react-refresh': [ '0.17.0' ],
+15 silly audit   'react-router': [ '6.30.3' ],
+15 silly audit   'react-router-dom': [ '6.30.3' ],
+15 silly audit   rollup: [ '4.57.1' ],
+15 silly audit   scheduler: [ '0.23.2' ],
+15 silly audit   semver: [ '6.3.1' ],
+15 silly audit   'source-map-js': [ '1.2.1' ],
+15 silly audit   tailwindcss: [ '4.2.0' ],
+15 silly audit   tapable: [ '2.3.0' ],
+15 silly audit   'update-browserslist-db': [ '1.2.3' ],
+15 silly audit   vite: [ '5.4.21' ],
+15 silly audit   yallist: [ '3.1.1' ]
+15 silly audit }
+16 http cache yallist@https://registry.npmjs.org/yallist/-/yallist-3.1.1.tgz 1ms (cache hit)
+17 http cache vite@https://registry.npmjs.org/vite/-/vite-5.4.21.tgz 0ms (cache hit)
+18 http cache update-browserslist-db@https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.2.3.tgz 0ms (cache hit)
+19 http cache tailwindcss@https://registry.npmjs.org/tailwindcss/-/tailwindcss-4.2.0.tgz 0ms (cache hit)
+20 http cache tapable@https://registry.npmjs.org/tapable/-/tapable-2.3.0.tgz 0ms (cache hit)
+21 http cache source-map-js@https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.1.tgz 0ms (cache hit)
+22 http cache semver@https://registry.npmjs.org/semver/-/semver-6.3.1.tgz 0ms (cache hit)
+23 http cache react-router-dom@https://registry.npmjs.org/react-router-dom/-/react-router-dom-6.30.3.tgz 0ms (cache hit)
+24 http cache scheduler@https://registry.npmjs.org/scheduler/-/scheduler-0.23.2.tgz 0ms (cache hit)
+25 http cache rollup@https://registry.npmjs.org/rollup/-/rollup-4.57.1.tgz 0ms (cache hit)
+26 http cache react-router@https://registry.npmjs.org/react-router/-/react-router-6.30.3.tgz 0ms (cache hit)
+27 http cache react-refresh@https://registry.npmjs.org/react-refresh/-/react-refresh-0.17.0.tgz 0ms (cache hit)
+28 http cache react-dom@https://registry.npmjs.org/react-dom/-/react-dom-18.3.1.tgz 0ms (cache hit)
+29 http cache react@https://registry.npmjs.org/react/-/react-18.3.1.tgz 0ms (cache hit)
+30 http cache react-hot-toast@https://registry.npmjs.org/react-hot-toast/-/react-hot-toast-2.6.0.tgz 0ms (cache hit)
+31 http cache qrcode.react@https://registry.npmjs.org/qrcode.react/-/qrcode.react-4.2.0.tgz 0ms (cache hit)
+32 http cache proxy-from-env@https://registry.npmjs.org/proxy-from-env/-/proxy-from-env-1.1.0.tgz 0ms (cache hit)
+33 http cache postcss-value-parser@https://registry.npmjs.org/postcss-value-parser/-/postcss-value-parser-4.2.0.tgz 0ms (cache hit)
+34 http cache postcss@https://registry.npmjs.org/postcss/-/postcss-8.5.6.tgz 0ms (cache hit)
+35 http cache picocolors@https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz 0ms (cache hit)
+36 http cache node-releases@https://registry.npmjs.org/node-releases/-/node-releases-2.0.27.tgz 0ms (cache hit)
+37 http cache mime-types@https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz 0ms (cache hit)
+38 http cache nanoid@https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz 0ms (cache hit)
+39 http cache ms@https://registry.npmjs.org/ms/-/ms-2.1.3.tgz 0ms (cache hit)
+40 http cache mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz 0ms (cache hit)
+41 http cache math-intrinsics@https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz 0ms (cache hit)
+42 http cache magic-string@https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz 0ms (cache hit)
+43 http cache loose-envify@https://registry.npmjs.org/loose-envify/-/loose-envify-1.4.0.tgz 0ms (cache hit)
+44 http cache json5@https://registry.npmjs.org/json5/-/json5-2.2.3.tgz 0ms (cache hit)
+45 http cache lru-cache@https://registry.npmjs.org/lru-cache/-/lru-cache-5.1.1.tgz 0ms (cache hit)
+46 http cache lightningcss@https://registry.npmjs.org/lightningcss/-/lightningcss-1.31.1.tgz 0ms (cache hit)
+47 http cache js-tokens@https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0.tgz 0ms (cache hit)
+48 http cache jsesc@https://registry.npmjs.org/jsesc/-/jsesc-3.1.0.tgz 0ms (cache hit)
+49 http cache jiti@https://registry.npmjs.org/jiti/-/jiti-2.6.1.tgz 0ms (cache hit)
+50 http cache html5-qrcode@https://registry.npmjs.org/html5-qrcode/-/html5-qrcode-2.3.8.tgz 0ms (cache hit)
+51 http cache lightningcss-win32-x64-msvc@https://registry.npmjs.org/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.31.1.tgz 0ms (cache hit)
+52 http cache hasown@https://registry.npmjs.org/hasown/-/hasown-2.0.2.tgz 0ms (cache hit)
+53 http cache has-tostringtag@https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz 0ms (cache hit)
+54 http cache has-symbols@https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz 0ms (cache hit)
+55 http cache graceful-fs@https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.11.tgz 0ms (cache hit)
+56 http cache gopd@https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz 0ms (cache hit)
+57 http cache goober@https://registry.npmjs.org/goober/-/goober-2.1.18.tgz 0ms (cache hit)
+58 http cache get-intrinsic@https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz 0ms (cache hit)
+59 http cache gensync@https://registry.npmjs.org/gensync/-/gensync-1.0.0-beta.2.tgz 0ms (cache hit)
+60 http cache get-proto@https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz 0ms (cache hit)
+61 http cache fraction.js@https://registry.npmjs.org/fraction.js/-/fraction.js-5.3.4.tgz 0ms (cache hit)
+62 http cache form-data@https://registry.npmjs.org/form-data/-/form-data-4.0.5.tgz 0ms (cache hit)
+63 http cache function-bind@https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz 0ms (cache hit)
+64 http cache esbuild@https://registry.npmjs.org/esbuild/-/esbuild-0.21.5.tgz 0ms (cache hit)
+65 http cache es-set-tostringtag@https://registry.npmjs.org/es-set-tostringtag/-/es-set-tostringtag-2.1.0.tgz 0ms (cache hit)
+66 http cache follow-redirects@https://registry.npmjs.org/follow-redirects/-/follow-redirects-1.15.11.tgz 0ms (cache hit)
+67 http cache escalade@https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz 0ms (cache hit)
+68 http cache es-object-atoms@https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.1.tgz 0ms (cache hit)
+69 http cache es-define-property@https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz 0ms (cache hit)
+70 http cache es-errors@https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz 0ms (cache hit)
+71 http cache enhanced-resolve@https://registry.npmjs.org/enhanced-resolve/-/enhanced-resolve-5.19.0.tgz 0ms (cache hit)
+72 http cache dunder-proto@https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz 0ms (cache hit)
+73 http cache electron-to-chromium@https://registry.npmjs.org/electron-to-chromium/-/electron-to-chromium-1.5.283.tgz 0ms (cache hit)
+74 http cache delayed-stream@https://registry.npmjs.org/delayed-stream/-/delayed-stream-1.0.0.tgz 0ms (cache hit)
+75 http cache detect-libc@https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz 0ms (cache hit)
+76 http cache debug@https://registry.npmjs.org/debug/-/debug-4.4.3.tgz 0ms (cache hit)
+77 http cache combined-stream@https://registry.npmjs.org/combined-stream/-/combined-stream-1.0.8.tgz 0ms (cache hit)
+78 http cache caniuse-lite@https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001766.tgz 0ms (cache hit)
+79 http cache csstype@https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz 0ms (cache hit)
+80 http cache call-bind-apply-helpers@https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz 0ms (cache hit)
+81 http cache browserslist@https://registry.npmjs.org/browserslist/-/browserslist-4.28.1.tgz 0ms (cache hit)
+82 http cache @vitejs/plugin-react@https://registry.npmjs.org/@vitejs/plugin-react/-/plugin-react-4.7.0.tgz 0ms (cache hit)
+83 http cache axios@https://registry.npmjs.org/axios/-/axios-1.13.4.tgz 0ms (cache hit)
+84 http cache autoprefixer@https://registry.npmjs.org/autoprefixer/-/autoprefixer-10.4.24.tgz 0ms (cache hit)
+85 http cache asynckit@https://registry.npmjs.org/asynckit/-/asynckit-0.4.0.tgz 0ms (cache hit)
+86 http cache @types/babel__traverse@https://registry.npmjs.org/@types/babel__traverse/-/babel__traverse-7.28.0.tgz 0ms (cache hit)
+87 http cache @types/estree@https://registry.npmjs.org/@types/estree/-/estree-1.0.8.tgz 0ms (cache hit)
+88 http cache baseline-browser-mapping@https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.9.19.tgz 0ms (cache hit)
+89 http cache @types/babel__template@https://registry.npmjs.org/@types/babel__template/-/babel__template-7.4.4.tgz 0ms (cache hit)
+90 http cache @types/babel__generator@https://registry.npmjs.org/@types/babel__generator/-/babel__generator-7.27.0.tgz 0ms (cache hit)
+91 http cache @tailwindcss/oxide-win32-x64-msvc@https://registry.npmjs.org/@tailwindcss/oxide-win32-x64-msvc/-/oxide-win32-x64-msvc-4.2.0.tgz 0ms (cache hit)
+92 http cache @tailwindcss/postcss@https://registry.npmjs.org/@tailwindcss/postcss/-/postcss-4.2.0.tgz 0ms (cache hit)
+93 http cache @tailwindcss/oxide@https://registry.npmjs.org/@tailwindcss/oxide/-/oxide-4.2.0.tgz 1ms (cache hit)
+94 http cache @tailwindcss/node@https://registry.npmjs.org/@tailwindcss/node/-/node-4.2.0.tgz 0ms (cache hit)
+95 http cache @remix-run/router@https://registry.npmjs.org/@remix-run/router/-/router-1.23.2.tgz 0ms (cache hit)
+96 http cache @rollup/rollup-win32-x64-gnu@https://registry.npmjs.org/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.57.1.tgz 0ms (cache hit)
+97 http cache @rollup/rollup-win32-x64-msvc@https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.57.1.tgz 0ms (cache hit)
+98 http cache @types/babel__core@https://registry.npmjs.org/@types/babel__core/-/babel__core-7.20.5.tgz 0ms (cache hit)
+99 http cache @rolldown/pluginutils@https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.0.0-beta.27.tgz 0ms (cache hit)
+100 http cache @jridgewell/trace-mapping@https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz 0ms (cache hit)
+101 http cache convert-source-map@https://registry.npmjs.org/convert-source-map/-/convert-source-map-2.0.0.tgz 0ms (cache hit)
+102 http cache @jridgewell/remapping@https://registry.npmjs.org/@jridgewell/remapping/-/remapping-2.3.5.tgz 0ms (cache hit)
+103 http cache @jridgewell/sourcemap-codec@https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz 0ms (cache hit)
+104 http cache @jridgewell/resolve-uri@https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz 0ms (cache hit)
+105 http cache @jridgewell/gen-mapping@https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz 0ms (cache hit)
+106 http cache @esbuild/win32-x64@https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.21.5.tgz 0ms (cache hit)
+107 http cache @babel/types@https://registry.npmjs.org/@babel/types/-/types-7.28.6.tgz 0ms (cache hit)
+108 http cache @babel/traverse@https://registry.npmjs.org/@babel/traverse/-/traverse-7.28.6.tgz 0ms (cache hit)
+109 http cache @babel/plugin-transform-react-jsx-source@https://registry.npmjs.org/@babel/plugin-transform-react-jsx-source/-/plugin-transform-react-jsx-source-7.27.1.tgz 0ms (cache hit)
+110 http cache @babel/template@https://registry.npmjs.org/@babel/template/-/template-7.28.6.tgz 0ms (cache hit)
+111 http cache @babel/plugin-transform-react-jsx-self@https://registry.npmjs.org/@babel/plugin-transform-react-jsx-self/-/plugin-transform-react-jsx-self-7.27.1.tgz 0ms (cache hit)
+112 http cache @babel/parser@https://registry.npmjs.org/@babel/parser/-/parser-7.28.6.tgz 0ms (cache hit)
+113 http cache @babel/helpers@https://registry.npmjs.org/@babel/helpers/-/helpers-7.28.6.tgz 0ms (cache hit)
+114 http cache @babel/helper-validator-option@https://registry.npmjs.org/@babel/helper-validator-option/-/helper-validator-option-7.27.1.tgz 0ms (cache hit)
+115 http cache @babel/helper-validator-identifier@https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.28.5.tgz 0ms (cache hit)
+116 http cache @babel/helper-string-parser@https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.27.1.tgz 0ms (cache hit)
+117 http cache @babel/helper-plugin-utils@https://registry.npmjs.org/@babel/helper-plugin-utils/-/helper-plugin-utils-7.28.6.tgz 0ms (cache hit)
+118 http cache @babel/helper-globals@https://registry.npmjs.org/@babel/helper-globals/-/helper-globals-7.28.0.tgz 0ms (cache hit)
+119 http cache @babel/helper-module-transforms@https://registry.npmjs.org/@babel/helper-module-transforms/-/helper-module-transforms-7.28.6.tgz 0ms (cache hit)
+120 http cache @babel/helper-module-imports@https://registry.npmjs.org/@babel/helper-module-imports/-/helper-module-imports-7.28.6.tgz 0ms (cache hit)
+121 http cache @babel/helper-compilation-targets@https://registry.npmjs.org/@babel/helper-compilation-targets/-/helper-compilation-targets-7.28.6.tgz 0ms (cache hit)
+122 http cache @babel/generator@https://registry.npmjs.org/@babel/generator/-/generator-7.28.6.tgz 0ms (cache hit)
+123 http cache @babel/core@https://registry.npmjs.org/@babel/core/-/core-7.28.6.tgz 0ms (cache hit)
+124 http cache @babel/code-frame@https://registry.npmjs.org/@babel/code-frame/-/code-frame-7.28.6.tgz 0ms (cache hit)
+125 http cache @babel/compat-data@https://registry.npmjs.org/@babel/compat-data/-/compat-data-7.28.6.tgz 0ms (cache hit)
+126 silly tarball no local data for yallist@https://registry.npmjs.org/yallist/-/yallist-3.1.1.tgz. Extracting by manifest.
+127 silly tarball no local data for vite@https://registry.npmjs.org/vite/-/vite-5.4.21.tgz. Extracting by manifest.
+128 silly tarball no local data for update-browserslist-db@https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.2.3.tgz. Extracting by manifest.
+129 http cache @alloc/quick-lru@https://registry.npmjs.org/@alloc/quick-lru/-/quick-lru-5.2.0.tgz 0ms (cache hit)
+130 silly tarball no local data for tailwindcss@https://registry.npmjs.org/tailwindcss/-/tailwindcss-4.2.0.tgz. Extracting by manifest.
+131 silly tarball no local data for tapable@https://registry.npmjs.org/tapable/-/tapable-2.3.0.tgz. Extracting by manifest.
+132 silly tarball no local data for source-map-js@https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.1.tgz. Extracting by manifest.
+133 silly tarball no local data for semver@https://registry.npmjs.org/semver/-/semver-6.3.1.tgz. Extracting by manifest.
+134 silly tarball no local data for react-router-dom@https://registry.npmjs.org/react-router-dom/-/react-router-dom-6.30.3.tgz. Extracting by manifest.
+135 silly tarball no local data for scheduler@https://registry.npmjs.org/scheduler/-/scheduler-0.23.2.tgz. Extracting by manifest.
+136 silly tarball no local data for rollup@https://registry.npmjs.org/rollup/-/rollup-4.57.1.tgz. Extracting by manifest.
+137 silly tarball no local data for react-router@https://registry.npmjs.org/react-router/-/react-router-6.30.3.tgz. Extracting by manifest.
+138 silly tarball no local data for react-refresh@https://registry.npmjs.org/react-refresh/-/react-refresh-0.17.0.tgz. Extracting by manifest.
+139 silly tarball no local data for react-dom@https://registry.npmjs.org/react-dom/-/react-dom-18.3.1.tgz. Extracting by manifest.
+140 silly tarball no local data for react@https://registry.npmjs.org/react/-/react-18.3.1.tgz. Extracting by manifest.
+141 silly tarball no local data for react-hot-toast@https://registry.npmjs.org/react-hot-toast/-/react-hot-toast-2.6.0.tgz. Extracting by manifest.
+142 silly tarball no local data for qrcode.react@https://registry.npmjs.org/qrcode.react/-/qrcode.react-4.2.0.tgz. Extracting by manifest.
+143 silly tarball no local data for proxy-from-env@https://registry.npmjs.org/proxy-from-env/-/proxy-from-env-1.1.0.tgz. Extracting by manifest.
+144 silly tarball no local data for postcss-value-parser@https://registry.npmjs.org/postcss-value-parser/-/postcss-value-parser-4.2.0.tgz. Extracting by manifest.
+145 silly tarball no local data for postcss@https://registry.npmjs.org/postcss/-/postcss-8.5.6.tgz. Extracting by manifest.
+146 silly tarball no local data for picocolors@https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz. Extracting by manifest.
+147 silly tarball no local data for node-releases@https://registry.npmjs.org/node-releases/-/node-releases-2.0.27.tgz. Extracting by manifest.
+148 silly tarball no local data for mime-types@https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz. Extracting by manifest.
+149 silly tarball no local data for nanoid@https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz. Extracting by manifest.
+150 silly tarball no local data for ms@https://registry.npmjs.org/ms/-/ms-2.1.3.tgz. Extracting by manifest.
+151 silly tarball no local data for mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz. Extracting by manifest.
+152 silly tarball no local data for math-intrinsics@https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz. Extracting by manifest.
+153 silly tarball no local data for magic-string@https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz. Extracting by manifest.
+154 silly tarball no local data for loose-envify@https://registry.npmjs.org/loose-envify/-/loose-envify-1.4.0.tgz. Extracting by manifest.
+155 silly tarball no local data for json5@https://registry.npmjs.org/json5/-/json5-2.2.3.tgz. Extracting by manifest.
+156 silly tarball no local data for lru-cache@https://registry.npmjs.org/lru-cache/-/lru-cache-5.1.1.tgz. Extracting by manifest.
+157 silly tarball no local data for lightningcss@https://registry.npmjs.org/lightningcss/-/lightningcss-1.31.1.tgz. Extracting by manifest.
+158 silly tarball no local data for jsesc@https://registry.npmjs.org/jsesc/-/jsesc-3.1.0.tgz. Extracting by manifest.
+159 silly tarball no local data for js-tokens@https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0.tgz. Extracting by manifest.
+160 silly tarball no local data for jiti@https://registry.npmjs.org/jiti/-/jiti-2.6.1.tgz. Extracting by manifest.
+161 silly tarball no local data for html5-qrcode@https://registry.npmjs.org/html5-qrcode/-/html5-qrcode-2.3.8.tgz. Extracting by manifest.
+162 silly tarball no local data for lightningcss-win32-x64-msvc@https://registry.npmjs.org/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.31.1.tgz. Extracting by manifest.
+163 silly tarball no local data for hasown@https://registry.npmjs.org/hasown/-/hasown-2.0.2.tgz. Extracting by manifest.
+164 silly tarball no local data for has-tostringtag@https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz. Extracting by manifest.
+165 silly tarball no local data for has-symbols@https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz. Extracting by manifest.
+166 silly tarball no local data for graceful-fs@https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.11.tgz. Extracting by manifest.
+167 silly tarball no local data for gopd@https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz. Extracting by manifest.
+168 silly tarball no local data for goober@https://registry.npmjs.org/goober/-/goober-2.1.18.tgz. Extracting by manifest.
+169 silly tarball no local data for get-intrinsic@https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz. Extracting by manifest.
+170 silly tarball no local data for gensync@https://registry.npmjs.org/gensync/-/gensync-1.0.0-beta.2.tgz. Extracting by manifest.
+171 silly tarball no local data for get-proto@https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz. Extracting by manifest.
+172 silly tarball no local data for fraction.js@https://registry.npmjs.org/fraction.js/-/fraction.js-5.3.4.tgz. Extracting by manifest.
+173 silly tarball no local data for form-data@https://registry.npmjs.org/form-data/-/form-data-4.0.5.tgz. Extracting by manifest.
+174 silly tarball no local data for function-bind@https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz. Extracting by manifest.
+175 silly tarball no local data for esbuild@https://registry.npmjs.org/esbuild/-/esbuild-0.21.5.tgz. Extracting by manifest.
+176 silly tarball no local data for es-set-tostringtag@https://registry.npmjs.org/es-set-tostringtag/-/es-set-tostringtag-2.1.0.tgz. Extracting by manifest.
+177 silly tarball no local data for follow-redirects@https://registry.npmjs.org/follow-redirects/-/follow-redirects-1.15.11.tgz. Extracting by manifest.
+178 silly tarball no local data for escalade@https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz. Extracting by manifest.
+179 silly tarball no local data for es-object-atoms@https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.1.tgz. Extracting by manifest.
+180 silly tarball no local data for es-define-property@https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz. Extracting by manifest.
+181 silly tarball no local data for es-errors@https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz. Extracting by manifest.
+182 silly tarball no local data for enhanced-resolve@https://registry.npmjs.org/enhanced-resolve/-/enhanced-resolve-5.19.0.tgz. Extracting by manifest.
+183 silly tarball no local data for dunder-proto@https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz. Extracting by manifest.
+184 silly tarball no local data for electron-to-chromium@https://registry.npmjs.org/electron-to-chromium/-/electron-to-chromium-1.5.283.tgz. Extracting by manifest.
+185 silly tarball no local data for delayed-stream@https://registry.npmjs.org/delayed-stream/-/delayed-stream-1.0.0.tgz. Extracting by manifest.
+186 silly tarball no local data for detect-libc@https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz. Extracting by manifest.
+187 silly tarball no local data for debug@https://registry.npmjs.org/debug/-/debug-4.4.3.tgz. Extracting by manifest.
+188 silly tarball no local data for combined-stream@https://registry.npmjs.org/combined-stream/-/combined-stream-1.0.8.tgz. Extracting by manifest.
+189 silly tarball no local data for caniuse-lite@https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001766.tgz. Extracting by manifest.
+190 silly tarball no local data for csstype@https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz. Extracting by manifest.
+191 silly tarball no local data for call-bind-apply-helpers@https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz. Extracting by manifest.
+192 silly tarball no local data for browserslist@https://registry.npmjs.org/browserslist/-/browserslist-4.28.1.tgz. Extracting by manifest.
+193 silly tarball no local data for @vitejs/plugin-react@https://registry.npmjs.org/@vitejs/plugin-react/-/plugin-react-4.7.0.tgz. Extracting by manifest.
+194 silly tarball no local data for axios@https://registry.npmjs.org/axios/-/axios-1.13.4.tgz. Extracting by manifest.
+195 silly tarball no local data for autoprefixer@https://registry.npmjs.org/autoprefixer/-/autoprefixer-10.4.24.tgz. Extracting by manifest.
+196 silly tarball no local data for asynckit@https://registry.npmjs.org/asynckit/-/asynckit-0.4.0.tgz. Extracting by manifest.
+197 silly tarball no local data for @types/babel__traverse@https://registry.npmjs.org/@types/babel__traverse/-/babel__traverse-7.28.0.tgz. Extracting by manifest.
+198 silly tarball no local data for @types/estree@https://registry.npmjs.org/@types/estree/-/estree-1.0.8.tgz. Extracting by manifest.
+199 silly tarball no local data for baseline-browser-mapping@https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.9.19.tgz. Extracting by manifest.
+200 silly tarball no local data for @types/babel__template@https://registry.npmjs.org/@types/babel__template/-/babel__template-7.4.4.tgz. Extracting by manifest.
+201 silly tarball no local data for @types/babel__generator@https://registry.npmjs.org/@types/babel__generator/-/babel__generator-7.27.0.tgz. Extracting by manifest.
+202 silly tarball no local data for @tailwindcss/oxide-win32-x64-msvc@https://registry.npmjs.org/@tailwindcss/oxide-win32-x64-msvc/-/oxide-win32-x64-msvc-4.2.0.tgz. Extracting by manifest.
+203 silly tarball no local data for @tailwindcss/postcss@https://registry.npmjs.org/@tailwindcss/postcss/-/postcss-4.2.0.tgz. Extracting by manifest.
+204 silly tarball no local data for @tailwindcss/oxide@https://registry.npmjs.org/@tailwindcss/oxide/-/oxide-4.2.0.tgz. Extracting by manifest.
+205 silly tarball no local data for @tailwindcss/node@https://registry.npmjs.org/@tailwindcss/node/-/node-4.2.0.tgz. Extracting by manifest.
+206 silly tarball no local data for @remix-run/router@https://registry.npmjs.org/@remix-run/router/-/router-1.23.2.tgz. Extracting by manifest.
+207 silly tarball no local data for @rollup/rollup-win32-x64-gnu@https://registry.npmjs.org/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.57.1.tgz. Extracting by manifest.
+208 silly tarball no local data for @rollup/rollup-win32-x64-msvc@https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.57.1.tgz. Extracting by manifest.
+209 silly tarball no local data for @types/babel__core@https://registry.npmjs.org/@types/babel__core/-/babel__core-7.20.5.tgz. Extracting by manifest.
+210 silly tarball no local data for @rolldown/pluginutils@https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.0.0-beta.27.tgz. Extracting by manifest.
+211 silly tarball no local data for @jridgewell/trace-mapping@https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz. Extracting by manifest.
+212 silly tarball no local data for convert-source-map@https://registry.npmjs.org/convert-source-map/-/convert-source-map-2.0.0.tgz. Extracting by manifest.
+213 silly tarball no local data for @jridgewell/remapping@https://registry.npmjs.org/@jridgewell/remapping/-/remapping-2.3.5.tgz. Extracting by manifest.
+214 silly tarball no local data for @jridgewell/sourcemap-codec@https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz. Extracting by manifest.
+215 silly tarball no local data for @jridgewell/resolve-uri@https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz. Extracting by manifest.
+216 silly tarball no local data for @jridgewell/gen-mapping@https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz. Extracting by manifest.
+217 silly tarball no local data for @esbuild/win32-x64@https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.21.5.tgz. Extracting by manifest.
+218 silly tarball no local data for @babel/types@https://registry.npmjs.org/@babel/types/-/types-7.28.6.tgz. Extracting by manifest.
+219 silly tarball no local data for @babel/traverse@https://registry.npmjs.org/@babel/traverse/-/traverse-7.28.6.tgz. Extracting by manifest.
+220 silly tarball no local data for @babel/plugin-transform-react-jsx-source@https://registry.npmjs.org/@babel/plugin-transform-react-jsx-source/-/plugin-transform-react-jsx-source-7.27.1.tgz. Extracting by manifest.
+221 silly tarball no local data for @babel/template@https://registry.npmjs.org/@babel/template/-/template-7.28.6.tgz. Extracting by manifest.
+222 silly tarball no local data for @babel/plugin-transform-react-jsx-self@https://registry.npmjs.org/@babel/plugin-transform-react-jsx-self/-/plugin-transform-react-jsx-self-7.27.1.tgz. Extracting by manifest.
+223 silly tarball no local data for @babel/parser@https://registry.npmjs.org/@babel/parser/-/parser-7.28.6.tgz. Extracting by manifest.
+224 silly tarball no local data for @babel/helpers@https://registry.npmjs.org/@babel/helpers/-/helpers-7.28.6.tgz. Extracting by manifest.
+225 silly tarball no local data for @babel/helper-validator-option@https://registry.npmjs.org/@babel/helper-validator-option/-/helper-validator-option-7.27.1.tgz. Extracting by manifest.
+226 silly tarball no local data for @babel/helper-validator-identifier@https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.28.5.tgz. Extracting by manifest.
+227 silly tarball no local data for @babel/helper-string-parser@https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.27.1.tgz. Extracting by manifest.
+228 silly tarball no local data for @babel/helper-plugin-utils@https://registry.npmjs.org/@babel/helper-plugin-utils/-/helper-plugin-utils-7.28.6.tgz. Extracting by manifest.
+229 silly tarball no local data for @babel/helper-globals@https://registry.npmjs.org/@babel/helper-globals/-/helper-globals-7.28.0.tgz. Extracting by manifest.
+230 silly tarball no local data for @babel/helper-module-transforms@https://registry.npmjs.org/@babel/helper-module-transforms/-/helper-module-transforms-7.28.6.tgz. Extracting by manifest.
+231 silly tarball no local data for @babel/helper-module-imports@https://registry.npmjs.org/@babel/helper-module-imports/-/helper-module-imports-7.28.6.tgz. Extracting by manifest.
+232 silly tarball no local data for @babel/helper-compilation-targets@https://registry.npmjs.org/@babel/helper-compilation-targets/-/helper-compilation-targets-7.28.6.tgz. Extracting by manifest.
+233 silly tarball no local data for @babel/generator@https://registry.npmjs.org/@babel/generator/-/generator-7.28.6.tgz. Extracting by manifest.
+234 silly tarball no local data for @babel/core@https://registry.npmjs.org/@babel/core/-/core-7.28.6.tgz. Extracting by manifest.
+235 silly tarball no local data for @babel/code-frame@https://registry.npmjs.org/@babel/code-frame/-/code-frame-7.28.6.tgz. Extracting by manifest.
+236 silly tarball no local data for @babel/compat-data@https://registry.npmjs.org/@babel/compat-data/-/compat-data-7.28.6.tgz. Extracting by manifest.
+237 silly tarball no local data for @alloc/quick-lru@https://registry.npmjs.org/@alloc/quick-lru/-/quick-lru-5.2.0.tgz. Extracting by manifest.
+238 http fetch GET 200 https://registry.npmjs.org/yallist/-/yallist-3.1.1.tgz 708ms (cache miss)
+239 http fetch GET 200 https://registry.npmjs.org/npm 1217ms
+240 http fetch GET 200 https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.2.3.tgz 791ms (cache miss)
+241 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 926ms
+242 silly audit report {
+242 silly audit report   '@babel/core': [
+242 silly audit report     {
+242 silly audit report       id: 1120793,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-4x5r-pxfx-6jf8',
+242 silly audit report       title: '@babel/core: Arbitrary File Read via sourceMappingURL Comment',
+242 silly audit report       severity: 'low',
+242 silly audit report       vulnerable_versions: '<=7.29.0',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     }
+242 silly audit report   ],
+242 silly audit report   axios: [
+242 silly audit report     {
+242 silly audit report       id: 1118607,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-q8qp-cvcw-x6jj',
+242 silly audit report       title: 'Axios has prototype pollution read-side gadgets in HTTP adapter that allow credential injection and request hijacking',
+242 silly audit report       severity: 'high',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.2',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1119404,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-fvcv-3m26-pcqx',
+242 silly audit report       title: 'Axios has Unrestricted Cloud Metadata Exfiltration via Header Injection Chain',
+242 silly audit report       severity: 'moderate',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.0',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1119667,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-pjwm-pj3p-43mv',
+242 silly audit report       title: "axios's shouldBypassProxy does not recognize IPv4-mapped IPv6 addresses, allowing NO_PROXY bypass (incomplete fix for CVE-2025-62718)",
+242 silly audit report       severity: 'high',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.16.0',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1120125,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-62hf-57xw-28j9',
+242 silly audit report       title: 'Axios: unbounded recursion in toFormData causes DoS via deeply nested request data',
+242 silly audit report       severity: 'moderate',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1120547,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-hfxv-24rg-xrqf',
+242 silly audit report       title: 'Axios: Regular Expression Denial of Service (ReDoS) via Cookie Name Injection',
+242 silly audit report       severity: 'high',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.16.0',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1120643,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-777c-7fjr-54vf',
+242 silly audit report       title: 'Allocation of Resources Without Limits or Throttling in Axios',
+242 silly audit report       severity: 'high',
+242 silly audit report       vulnerable_versions: '>=1.7.0 <1.16.0',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1120645,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-p92q-9vqr-4j8v',
+242 silly audit report       title: 'Axios: Proxy-Authorization Credential Leak to Origin Server Across HTTP-to-HTTPS Redirect in Axios Node.js HTTP Adapter',
+242 silly audit report       severity: 'high',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.16.0',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1120647,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-j5f8-grm9-p9fc',
+242 silly audit report       title: 'Axios: Proxy-Authorization header leaks to redirect target when proxy is re-evaluated to direct connection',
+242 silly audit report       severity: 'high',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.16.0',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1120649,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-3g43-6gmg-66jw',
+242 silly audit report       title: 'axios Vulnerable to Credential Theft and Response Hijacking via Prototype Pollution Gadget in Config Merge',
+242 silly audit report       severity: 'high',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.2',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1120650,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-35jp-ww65-95wh',
+242 silly audit report       title: 'axios Vulnerable to Full Man-in-the-Middle via Prototype Pollution Gadget in `config.proxy`',
+242 silly audit report       severity: 'high',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.16.0',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1120652,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-898c-q2cr-xwhg',
+242 silly audit report       title: 'axios has DoS & Header Injection via Prototype Pollution Read-Side Gadgets in axios merge functions',
+242 silly audit report       severity: 'moderate',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.16.0',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1116673,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-3p68-rc4w-qgx5',
+242 silly audit report       title: 'Axios has a NO_PROXY Hostname Normalization Bypass that Leads to SSRF',
+242 silly audit report       severity: 'moderate',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.0',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1117574,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-w9j2-pvgh-6h63',
+242 silly audit report       title: 'Axios: Authentication Bypass via Prototype Pollution Gadget in `validateStatus` Merge Strategy',
+242 silly audit report       severity: 'moderate',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1117576,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-pmwg-cvhr-8vh7',
+242 silly audit report       title: 'Axios: Incomplete Fix for CVE-2025-62718 — NO_PROXY Protection Bypassed via RFC 1122 Loopback Subnet (127.0.0.0/8) in Axios 1.15.0',
+242 silly audit report       severity: 'high',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1117577,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-3w6x-2g7m-8v23',
+242 silly audit report       title: 'Axios: Invisible JSON Response Tampering via Prototype Pollution Gadget in `parseReviver`',
+242 silly audit report       severity: 'moderate',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.2',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1117580,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-xhjh-pmcv-23jw',
+242 silly audit report       title: 'Axios: Null Byte Injection via Reverse-Encoding in AxiosURLSearchParams',
+242 silly audit report       severity: 'low',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1117581,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-445q-vr5w-6q77',
+242 silly audit report       title: 'Axios: CRLF Injection in multipart/form-data body via unsanitized blob.type in formDataToStream',
+242 silly audit report       severity: 'moderate',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1117583,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-m7pr-hjqh-92cm',
+242 silly audit report       title: 'Axios: no_proxy bypass via IP alias allows SSRF',
+242 silly audit report       severity: 'moderate',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1117587,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-5c9x-8gcm-mpgx',
+242 silly audit report       title: "Axios' HTTP adapter-streamed uploads bypass maxBodyLength when maxRedirects: 0",
+242 silly audit report       severity: 'moderate',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1117589,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-vf2m-468p-8v99',
+242 silly audit report       title: 'Axios: HTTP adapter streamed responses bypass maxContentLength',
+242 silly audit report       severity: 'moderate',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1117591,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-pf86-5x62-jrwf',
+242 silly audit report       title: 'Axios: Prototype Pollution Gadgets - Response Tampering, Data Exfiltration, and Request Hijacking',
+242 silly audit report       severity: 'high',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1117593,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-6chq-wfr3-2hj9',
+242 silly audit report       title: 'Axios: Header Injection via Prototype Pollution',
+242 silly audit report       severity: 'high',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1117595,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-xx6v-rp6x-q39c',
+242 silly audit report       title: 'Axios: XSRF Token Cross-Origin Leakage via Prototype Pollution Gadget in `withXSRFToken` Boolean Coercion',
+242 silly audit report       severity: 'moderate',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1117858,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-43fc-jf86-j433',
+242 silly audit report       title: 'Axios is Vulnerable to Denial of Service via __proto__ Key in mergeConfig',
+242 silly audit report       severity: 'high',
+242 silly audit report       vulnerable_versions: '>=1.0.0 <=1.13.4',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     }
+242 silly audit report   ],
+242 silly audit report   esbuild: [
+242 silly audit report     {
+242 silly audit report       id: 1102341,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-67mh-4wv8-2f99',
+242 silly audit report       title: 'esbuild enables any website to send any requests to the development server and read the response',
+242 silly audit report       severity: 'moderate',
+242 silly audit report       vulnerable_versions: '<=0.24.2',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     }
+242 silly audit report   ],
+242 silly audit report   'follow-redirects': [
+242 silly audit report     {
+242 silly audit report       id: 1116560,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-r4q5-vmmm-2653',
+242 silly audit report       title: 'follow-redirects leaks Custom Authentication Headers to Cross-Domain Redirect Targets',
+242 silly audit report       severity: 'moderate',
+242 silly audit report       vulnerable_versions: '<=1.15.11',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     }
+242 silly audit report   ],
+242 silly audit report   'form-data': [
+242 silly audit report     {
+242 silly audit report       id: 1120743,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-hmw2-7cc7-3qxx',
+242 silly audit report       title: 'form-data: CRLF injection in form-data via unescaped multipart field names and filenames',
+242 silly audit report       severity: 'high',
+242 silly audit report       vulnerable_versions: '>=4.0.0 <4.0.6',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     }
+242 silly audit report   ],
+242 silly audit report   postcss: [
+242 silly audit report     {
+242 silly audit report       id: 1117015,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-qx2v-qp2m-jg93',
+242 silly audit report       title: 'PostCSS has XSS via Unescaped </style> in its CSS Stringify Output',
+242 silly audit report       severity: 'moderate',
+242 silly audit report       vulnerable_versions: '<8.5.10',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     }
+242 silly audit report   ],
+242 silly audit report   'react-router': [
+242 silly audit report     {
+242 silly audit report       id: 1120064,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-2j2x-hqr9-3h42',
+242 silly audit report       title: "React Router's same-origin redirect with path starting // causes open redirect via protocol-relative URL reinterpretation",
+242 silly audit report       severity: 'moderate',
+242 silly audit report       vulnerable_versions: '>=6.7.0 <6.30.4',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     }
+242 silly audit report   ],
+242 silly audit report   rollup: [
+242 silly audit report     {
+242 silly audit report       id: 1113515,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-mw96-cpmx-2vgc',
+242 silly audit report       title: 'Rollup 4 has Arbitrary File Write via Path Traversal',
+242 silly audit report       severity: 'high',
+242 silly audit report       vulnerable_versions: '>=4.0.0 <4.59.0',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     }
+242 silly audit report   ],
+242 silly audit report   vite: [
+242 silly audit report     {
+242 silly audit report       id: 1120784,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-v6wh-96g9-6wx3',
+242 silly audit report       title: 'launch-editor: NTLMv2 hash disclosure via UNC path handling on Windows',
+242 silly audit report       severity: 'moderate',
+242 silly audit report       vulnerable_versions: '<=6.4.2',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1120789,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-fx2h-pf6j-xcff',
+242 silly audit report       title: 'vite: `server.fs.deny` bypass on Windows alternate paths',
+242 silly audit report       severity: 'high',
+242 silly audit report       vulnerable_versions: '<=6.4.2',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     },
+242 silly audit report     {
+242 silly audit report       id: 1116229,
+242 silly audit report       url: 'https://github.com/advisories/GHSA-4w7w-66w2-5vf9',
+242 silly audit report       title: 'Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling',
+242 silly audit report       severity: 'moderate',
+242 silly audit report       vulnerable_versions: '<=6.4.1',
+242 silly audit report       cwe: [Array],
+242 silly audit report       cvss: [Object]
+242 silly audit report     }
+242 silly audit report   ]
+242 silly audit report }
+243 silly packumentCache corgi:https://registry.npmjs.org/@babel%2fcore cache-miss
+244 silly packumentCache corgi:https://registry.npmjs.org/axios cache-miss
+245 silly packumentCache corgi:https://registry.npmjs.org/esbuild cache-miss
+246 silly packumentCache corgi:https://registry.npmjs.org/follow-redirects cache-miss
+247 silly packumentCache corgi:https://registry.npmjs.org/form-data cache-miss
+248 silly packumentCache corgi:https://registry.npmjs.org/postcss cache-miss
+249 silly packumentCache corgi:https://registry.npmjs.org/react-router cache-miss
+250 silly packumentCache corgi:https://registry.npmjs.org/rollup cache-miss
+251 silly packumentCache corgi:https://registry.npmjs.org/vite cache-miss
+252 http fetch GET 200 https://registry.npmjs.org/semver/-/semver-6.3.1.tgz 1158ms (cache miss)
+253 http fetch GET 200 https://registry.npmjs.org/react-refresh/-/react-refresh-0.17.0.tgz 1171ms (cache miss)
+254 http fetch GET 200 https://registry.npmjs.org/loose-envify/-/loose-envify-1.4.0.tgz 1191ms (cache miss)
+255 http fetch GET 200 https://registry.npmjs.org/ms/-/ms-2.1.3.tgz 1209ms (cache miss)
+256 http fetch GET 200 https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz 1232ms (cache miss)
+257 http fetch GET 200 https://registry.npmjs.org/lru-cache/-/lru-cache-5.1.1.tgz 1227ms (cache miss)
+258 http fetch GET 200 https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz 1286ms (cache miss)
+259 http fetch GET 200 https://registry.npmjs.org/node-releases/-/node-releases-2.0.27.tgz 1304ms (cache miss)
+260 http fetch GET 200 https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz 1323ms (cache miss)
+261 http fetch GET 200 https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz 1340ms (cache miss)
+262 http fetch GET 200 https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz 1340ms (cache miss)
+263 http fetch GET 200 https://registry.npmjs.org/jsesc/-/jsesc-3.1.0.tgz 1391ms (cache miss)
+264 http fetch GET 200 https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz 1423ms (cache miss)
+265 http fetch GET 200 https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz 1435ms (cache miss)
+266 http fetch GET 200 https://registry.npmjs.org/gensync/-/gensync-1.0.0-beta.2.tgz 1440ms (cache miss)
+267 http fetch GET 200 https://registry.npmjs.org/proxy-from-env/-/proxy-from-env-1.1.0.tgz 1499ms (cache miss)
+268 http fetch GET 200 https://registry.npmjs.org/es-set-tostringtag/-/es-set-tostringtag-2.1.0.tgz 1505ms (cache miss)
+269 http fetch GET 200 https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0.tgz 1566ms (cache miss)
+270 http fetch GET 200 https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.11.tgz 1562ms (cache miss)
+271 http fetch GET 200 https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz 1547ms (cache miss)
+272 http fetch GET 200 https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz 1608ms (cache miss)
+273 http fetch GET 200 https://registry.npmjs.org/delayed-stream/-/delayed-stream-1.0.0.tgz 1567ms (cache miss)
+274 http fetch GET 200 https://registry.npmjs.org/debug/-/debug-4.4.3.tgz 1565ms (cache miss)
+275 http fetch GET 200 https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.1.tgz 1617ms (cache miss)
+276 http fetch GET 200 https://registry.npmjs.org/combined-stream/-/combined-stream-1.0.8.tgz 1632ms (cache miss)
+277 http fetch GET 200 https://registry.npmjs.org/follow-redirects/-/follow-redirects-1.15.11.tgz 1673ms (cache miss)
+278 http fetch GET 200 https://registry.npmjs.org/asynckit/-/asynckit-0.4.0.tgz 1659ms (cache miss)
+279 http fetch GET 200 https://registry.npmjs.org/hasown/-/hasown-2.0.2.tgz 1728ms (cache miss)
+280 http fetch GET 200 https://registry.npmjs.org/@types/estree/-/estree-1.0.8.tgz 1684ms (cache miss)
+281 http fetch GET 200 https://registry.npmjs.org/@types/babel__traverse/-/babel__traverse-7.28.0.tgz 1709ms (cache miss)
+282 http fetch GET 200 https://registry.npmjs.org/@types/babel__template/-/babel__template-7.4.4.tgz 1716ms (cache miss)
+283 http fetch GET 200 https://registry.npmjs.org/@types/babel__generator/-/babel__generator-7.27.0.tgz 1730ms (cache miss)
+284 http fetch GET 200 https://registry.npmjs.org/@types/babel__core/-/babel__core-7.20.5.tgz 2056ms (cache miss)
+285 http fetch GET 200 https://registry.npmjs.org/convert-source-map/-/convert-source-map-2.0.0.tgz 2059ms (cache miss)
+286 http fetch GET 200 https://registry.npmjs.org/postcss-value-parser/-/postcss-value-parser-4.2.0.tgz 2201ms (cache miss)
+287 http fetch GET 200 https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.0.0-beta.27.tgz 2235ms (cache miss)
+288 http fetch GET 200 https://registry.npmjs.org/esbuild/-/esbuild-0.21.5.tgz 2347ms (cache miss)
+289 http fetch GET 200 https://registry.npmjs.org/qrcode.react/-/qrcode.react-4.2.0.tgz 2487ms (cache miss)
+290 http fetch GET 200 https://registry.npmjs.org/@babel/plugin-transform-react-jsx-source/-/plugin-transform-react-jsx-source-7.27.1.tgz 2415ms (cache miss)
+291 http fetch GET 200 https://registry.npmjs.org/form-data/-/form-data-4.0.5.tgz 2515ms (cache miss)
+292 http fetch GET 200 https://registry.npmjs.org/@tailwindcss/oxide/-/oxide-4.2.0.tgz 2466ms (cache miss)
+293 http fetch GET 200 https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz 2525ms (cache miss)
+294 http fetch GET 200 https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz 2553ms (cache miss)
+295 http fetch GET 200 https://registry.npmjs.org/@babel/helper-globals/-/helper-globals-7.28.0.tgz 2474ms (cache miss)
+296 http fetch GET 200 https://registry.npmjs.org/@babel/helper-validator-option/-/helper-validator-option-7.27.1.tgz 2491ms (cache miss)
+297 http fetch GET 200 https://registry.npmjs.org/@babel/plugin-transform-react-jsx-self/-/plugin-transform-react-jsx-self-7.27.1.tgz 2511ms (cache miss)
+298 http fetch GET 200 https://registry.npmjs.org/@babel/helper-module-imports/-/helper-module-imports-7.28.6.tgz 2500ms (cache miss)
+299 http fetch GET 200 https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.27.1.tgz 2524ms (cache miss)
+300 http fetch GET 200 https://registry.npmjs.org/@babel/helper-plugin-utils/-/helper-plugin-utils-7.28.6.tgz 2524ms (cache miss)
+301 http fetch GET 200 https://registry.npmjs.org/@babel/compat-data/-/compat-data-7.28.6.tgz 2509ms (cache miss)
+302 http fetch GET 200 https://registry.npmjs.org/@babel/helper-compilation-targets/-/helper-compilation-targets-7.28.6.tgz 2526ms (cache miss)
+303 http fetch GET 200 https://registry.npmjs.org/@alloc/quick-lru/-/quick-lru-5.2.0.tgz 2491ms (cache miss)
+304 http fetch GET 200 https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz 2620ms (cache miss)
+305 http fetch GET 200 https://registry.npmjs.org/@vitejs/plugin-react/-/plugin-react-4.7.0.tgz 2691ms (cache miss)
+306 http fetch GET 200 https://registry.npmjs.org/form-data 1941ms (cache miss)
+307 silly packumentCache corgi:https://registry.npmjs.org/form-data set size:undefined disposed:false
+308 http fetch GET 200 https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz 2798ms (cache miss)
+309 http fetch GET 200 https://registry.npmjs.org/follow-redirects 1995ms (cache miss)
+310 silly packumentCache corgi:https://registry.npmjs.org/follow-redirects set size:undefined disposed:false
+311 http fetch GET 200 https://registry.npmjs.org/@babel/code-frame/-/code-frame-7.28.6.tgz 2705ms (cache miss)
+312 http fetch GET 200 https://registry.npmjs.org/scheduler/-/scheduler-0.23.2.tgz 2870ms (cache miss)
+313 http fetch GET 200 https://registry.npmjs.org/electron-to-chromium/-/electron-to-chromium-1.5.283.tgz 2816ms (cache miss)
+314 http fetch GET 200 https://registry.npmjs.org/browserslist/-/browserslist-4.28.1.tgz 2832ms (cache miss)
+315 http fetch GET 200 https://registry.npmjs.org/@tailwindcss/postcss/-/postcss-4.2.0.tgz 2838ms (cache miss)
+316 http fetch GET 200 https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.9.19.tgz 2845ms (cache miss)
+317 http fetch GET 200 https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz 2820ms (cache miss)
+318 http fetch GET 200 https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz 2921ms (cache miss)
+319 http fetch GET 200 https://registry.npmjs.org/axios 2162ms (cache miss)
+320 silly packumentCache corgi:https://registry.npmjs.org/axios set size:undefined disposed:false
+321 http fetch GET 200 https://registry.npmjs.org/tapable/-/tapable-2.3.0.tgz 3166ms (cache miss)
+322 http fetch GET 200 https://registry.npmjs.org/postcss 2327ms (cache miss)
+323 silly packumentCache corgi:https://registry.npmjs.org/postcss set size:undefined disposed:false
+324 http fetch GET 200 https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.28.5.tgz 3084ms (cache miss)
+325 http fetch GET 200 https://registry.npmjs.org/@babel%2fcore 2388ms (cache miss)
+326 silly packumentCache corgi:https://registry.npmjs.org/@babel%2fcore set size:undefined disposed:false
+327 http fetch GET 200 https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.1.tgz 3742ms (cache miss)
+328 http fetch GET 200 https://registry.npmjs.org/@tailwindcss/node/-/node-4.2.0.tgz 3794ms (cache miss)
+329 http fetch GET 200 https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz 3879ms (cache miss)
+330 http fetch GET 200 https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz 3843ms (cache miss)
+331 http fetch GET 200 https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz 3834ms (cache miss)
+332 http fetch GET 200 https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz 3906ms (cache miss)
+333 http fetch GET 200 https://registry.npmjs.org/lightningcss/-/lightningcss-1.31.1.tgz 3959ms (cache miss)
+334 http fetch GET 200 https://registry.npmjs.org/esbuild 3153ms (cache miss)
+335 silly packumentCache corgi:https://registry.npmjs.org/esbuild set size:undefined disposed:false
+336 http fetch GET 200 https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz 4012ms (cache miss)
+337 http fetch GET 200 https://registry.npmjs.org/json5/-/json5-2.2.3.tgz 4038ms (cache miss)
+338 http fetch GET 200 https://registry.npmjs.org/react/-/react-18.3.1.tgz 4054ms (cache miss)
+339 http fetch GET 200 https://registry.npmjs.org/fraction.js/-/fraction.js-5.3.4.tgz 4038ms (cache miss)
+340 http fetch GET 200 https://registry.npmjs.org/@babel/helper-module-transforms/-/helper-module-transforms-7.28.6.tgz 4019ms (cache miss)
+341 http fetch GET 200 https://registry.npmjs.org/@babel/template/-/template-7.28.6.tgz 4033ms (cache miss)
+342 http fetch GET 200 https://registry.npmjs.org/react-router 3334ms (cache miss)
+343 silly packumentCache corgi:https://registry.npmjs.org/react-router set size:undefined disposed:false
+344 http fetch GET 200 https://registry.npmjs.org/react-hot-toast/-/react-hot-toast-2.6.0.tgz 4799ms (cache miss)
+345 http fetch GET 200 https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz 4692ms (cache miss)
+346 http fetch GET 200 https://registry.npmjs.org/react-router/-/react-router-6.30.3.tgz 4808ms (cache miss)
+347 http fetch GET 200 https://registry.npmjs.org/react-router-dom/-/react-router-dom-6.30.3.tgz 4836ms (cache miss)
+348 http fetch GET 200 https://registry.npmjs.org/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.57.1.tgz 4736ms (cache miss)
+349 http fetch GET 200 https://registry.npmjs.org/vite 4007ms (cache miss)
+350 silly packumentCache corgi:https://registry.npmjs.org/vite set size:undefined disposed:false
+351 http fetch GET 200 https://registry.npmjs.org/@jridgewell/remapping/-/remapping-2.3.5.tgz 4826ms (cache miss)
+352 http fetch GET 200 https://registry.npmjs.org/jiti/-/jiti-2.6.1.tgz 4944ms (cache miss)
+353 http fetch GET 200 https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz 4865ms (cache miss)
+354 http fetch GET 200 https://registry.npmjs.org/@babel/parser/-/parser-7.28.6.tgz 4863ms (cache miss)
+355 http fetch GET 200 https://registry.npmjs.org/rollup 4140ms (cache miss)
+356 silly packumentCache corgi:https://registry.npmjs.org/rollup set size:undefined disposed:false
+357 http fetch GET 200 https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.57.1.tgz 4934ms (cache miss)
+358 http fetch GET 200 https://registry.npmjs.org/tailwindcss/-/tailwindcss-4.2.0.tgz 5062ms (cache miss)
+359 silly packumentCache corgi:https://registry.npmjs.org/@babel%2fhelper-module-transforms cache-miss
+360 silly packumentCache corgi:https://registry.npmjs.org/@babel%2fplugin-transform-react-jsx-self cache-miss
+361 silly packumentCache corgi:https://registry.npmjs.org/@babel%2fplugin-transform-react-jsx-source cache-miss
+362 silly packumentCache corgi:https://registry.npmjs.org/@vitejs%2fplugin-react cache-miss
+363 http fetch GET 200 https://registry.npmjs.org/@tailwindcss/oxide-win32-x64-msvc/-/oxide-win32-x64-msvc-4.2.0.tgz 5052ms (cache miss)
+364 http fetch GET 200 https://registry.npmjs.org/postcss/-/postcss-8.5.6.tgz 5276ms (cache miss)
+365 http fetch GET 200 https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz 5175ms (cache miss)
+366 http fetch GET 200 https://registry.npmjs.org/enhanced-resolve/-/enhanced-resolve-5.19.0.tgz 5257ms (cache miss)
+367 http fetch GET 200 https://registry.npmjs.org/@babel%2fplugin-transform-react-jsx-source 262ms (cache miss)
+368 silly packumentCache corgi:https://registry.npmjs.org/@babel%2fplugin-transform-react-jsx-source set size:undefined disposed:false
+369 http fetch GET 200 https://registry.npmjs.org/@remix-run/router/-/router-1.23.2.tgz 5297ms (cache miss)
+370 http fetch GET 200 https://registry.npmjs.org/rollup/-/rollup-4.57.1.tgz 5403ms (cache miss)
+371 http fetch GET 200 https://registry.npmjs.org/@vitejs%2fplugin-react 335ms (cache miss)
+372 silly packumentCache corgi:https://registry.npmjs.org/@vitejs%2fplugin-react set size:undefined disposed:false
+373 http fetch GET 200 https://registry.npmjs.org/@babel%2fplugin-transform-react-jsx-self 367ms (cache miss)
+374 silly packumentCache corgi:https://registry.npmjs.org/@babel%2fplugin-transform-react-jsx-self set size:undefined disposed:false
+375 http fetch GET 200 https://registry.npmjs.org/@babel%2fhelper-module-transforms 376ms (cache miss)
+376 silly packumentCache corgi:https://registry.npmjs.org/@babel%2fhelper-module-transforms set size:undefined disposed:false
+377 http fetch GET 200 https://registry.npmjs.org/goober/-/goober-2.1.18.tgz 5630ms (cache miss)
+378 http fetch GET 200 https://registry.npmjs.org/@babel/generator/-/generator-7.28.6.tgz 5531ms (cache miss)
+379 http fetch GET 200 https://registry.npmjs.org/vite/-/vite-5.4.21.tgz 5706ms (cache miss)
+380 silly packumentCache corgi:https://registry.npmjs.org/@tailwindcss%2fpostcss cache-miss
+381 silly packumentCache corgi:https://registry.npmjs.org/autoprefixer cache-miss
+382 http fetch GET 200 https://registry.npmjs.org/react-dom/-/react-dom-18.3.1.tgz 5828ms (cache miss)
+383 http fetch GET 200 https://registry.npmjs.org/@babel/traverse/-/traverse-7.28.6.tgz 5825ms (cache miss)
+384 http fetch GET 200 https://registry.npmjs.org/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.31.1.tgz 5920ms (cache miss)
+385 http fetch GET 200 https://registry.npmjs.org/autoprefixer/-/autoprefixer-10.4.24.tgz 5900ms (cache miss)
+386 http fetch GET 200 https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.21.5.tgz 5893ms (cache miss)
+387 http fetch GET 200 https://registry.npmjs.org/autoprefixer 301ms (cache miss)
+388 silly packumentCache corgi:https://registry.npmjs.org/autoprefixer set size:undefined disposed:false
+389 http fetch GET 200 https://registry.npmjs.org/@tailwindcss%2fpostcss 452ms (cache miss)
+390 silly packumentCache corgi:https://registry.npmjs.org/@tailwindcss%2fpostcss set size:undefined disposed:false
+391 silly packumentCache corgi:https://registry.npmjs.org/react-router-dom cache-miss
+392 http fetch GET 200 https://registry.npmjs.org/axios/-/axios-1.13.4.tgz 6347ms (cache miss)
+393 http fetch GET 200 https://registry.npmjs.org/react-router-dom 225ms (cache miss)
+394 silly packumentCache corgi:https://registry.npmjs.org/react-router-dom set size:undefined disposed:false
+395 http fetch GET 200 https://registry.npmjs.org/@babel/core/-/core-7.28.6.tgz 7776ms (cache miss)
+396 http fetch GET 200 https://registry.npmjs.org/@babel/types/-/types-7.28.6.tgz 8061ms (cache miss)
+397 http fetch GET 200 https://registry.npmjs.org/@babel/helpers/-/helpers-7.28.6.tgz 8138ms (cache miss)
+398 http fetch GET 200 https://registry.npmjs.org/html5-qrcode/-/html5-qrcode-2.3.8.tgz 8350ms (cache miss)
+399 http fetch GET 200 https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001766.tgz 9826ms (cache miss)
+400 info run esbuild@0.21.5 postinstall node_modules/esbuild node install.js
+401 info run esbuild@0.21.5 postinstall { code: 0, signal: null }
+402 silly ADD node_modules/yallist
+403 silly ADD node_modules/vite
+404 silly ADD node_modules/update-browserslist-db
+405 silly ADD node_modules/tapable
+406 silly ADD node_modules/tailwindcss
+407 silly ADD node_modules/source-map-js
+408 silly ADD node_modules/semver
+409 silly ADD node_modules/scheduler
+410 silly ADD node_modules/rollup
+411 silly ADD node_modules/react-router-dom
+412 silly ADD node_modules/react-router
+413 silly ADD node_modules/react-refresh
+414 silly ADD node_modules/react-hot-toast
+415 silly ADD node_modules/react-dom
+416 silly ADD node_modules/react
+417 silly ADD node_modules/qrcode.react
+418 silly ADD node_modules/proxy-from-env
+419 silly ADD node_modules/postcss-value-parser
+420 silly ADD node_modules/postcss
+421 silly ADD node_modules/picocolors
+422 silly ADD node_modules/node-releases
+423 silly ADD node_modules/nanoid
+424 silly ADD node_modules/ms
+425 silly ADD node_modules/mime-types
+426 silly ADD node_modules/mime-db
+427 silly ADD node_modules/math-intrinsics
+428 silly ADD node_modules/magic-string
+429 silly ADD node_modules/lru-cache
+430 silly ADD node_modules/loose-envify
+431 silly ADD node_modules/lightningcss-win32-x64-msvc
+432 silly ADD node_modules/lightningcss
+433 silly ADD node_modules/json5
+434 silly ADD node_modules/jsesc
+435 silly ADD node_modules/js-tokens
+436 silly ADD node_modules/jiti
+437 silly ADD node_modules/html5-qrcode
+438 silly ADD node_modules/hasown
+439 silly ADD node_modules/has-tostringtag
+440 silly ADD node_modules/has-symbols
+441 silly ADD node_modules/graceful-fs
+442 silly ADD node_modules/gopd
+443 silly ADD node_modules/goober
+444 silly ADD node_modules/get-proto
+445 silly ADD node_modules/get-intrinsic
+446 silly ADD node_modules/gensync
+447 silly ADD node_modules/function-bind
+448 silly ADD node_modules/fraction.js
+449 silly ADD node_modules/form-data
+450 silly ADD node_modules/follow-redirects
+451 silly ADD node_modules/escalade
+452 silly ADD node_modules/esbuild
+453 silly ADD node_modules/es-set-tostringtag
+454 silly ADD node_modules/es-object-atoms
+455 silly ADD node_modules/es-errors
+456 silly ADD node_modules/es-define-property
+457 silly ADD node_modules/enhanced-resolve
+458 silly ADD node_modules/electron-to-chromium
+459 silly ADD node_modules/dunder-proto
+460 silly ADD node_modules/detect-libc
+461 silly ADD node_modules/delayed-stream
+462 silly ADD node_modules/debug
+463 silly ADD node_modules/csstype
+464 silly ADD node_modules/convert-source-map
+465 silly ADD node_modules/combined-stream
+466 silly ADD node_modules/caniuse-lite
+467 silly ADD node_modules/call-bind-apply-helpers
+468 silly ADD node_modules/browserslist
+469 silly ADD node_modules/baseline-browser-mapping
+470 silly ADD node_modules/axios
+471 silly ADD node_modules/autoprefixer
+472 silly ADD node_modules/asynckit
+473 silly ADD node_modules/@vitejs/plugin-react
+474 silly ADD node_modules/@types/estree
+475 silly ADD node_modules/@types/babel__traverse
+476 silly ADD node_modules/@types/babel__template
+477 silly ADD node_modules/@types/babel__generator
+478 silly ADD node_modules/@types/babel__core
+479 silly ADD node_modules/@tailwindcss/postcss
+480 silly ADD node_modules/@tailwindcss/oxide-win32-x64-msvc
+481 silly ADD node_modules/@tailwindcss/oxide
+482 silly ADD node_modules/@tailwindcss/node
+483 silly ADD node_modules/@rollup/rollup-win32-x64-msvc
+484 silly ADD node_modules/@rollup/rollup-win32-x64-gnu
+485 silly ADD node_modules/@rolldown/pluginutils
+486 silly ADD node_modules/@remix-run/router
+487 silly ADD node_modules/@jridgewell/trace-mapping
+488 silly ADD node_modules/@jridgewell/sourcemap-codec
+489 silly ADD node_modules/@jridgewell/resolve-uri
+490 silly ADD node_modules/@jridgewell/remapping
+491 silly ADD node_modules/@jridgewell/gen-mapping
+492 silly ADD node_modules/@esbuild/win32-x64
+493 silly ADD node_modules/@babel/types
+494 silly ADD node_modules/@babel/traverse
+495 silly ADD node_modules/@babel/template
+496 silly ADD node_modules/@babel/plugin-transform-react-jsx-source
+497 silly ADD node_modules/@babel/plugin-transform-react-jsx-self
+498 silly ADD node_modules/@babel/parser
+499 silly ADD node_modules/@babel/helpers
+500 silly ADD node_modules/@babel/helper-validator-option
+501 silly ADD node_modules/@babel/helper-validator-identifier
+502 silly ADD node_modules/@babel/helper-string-parser
+503 silly ADD node_modules/@babel/helper-plugin-utils
+504 silly ADD node_modules/@babel/helper-module-transforms
+505 silly ADD node_modules/@babel/helper-module-imports
+506 silly ADD node_modules/@babel/helper-globals
+507 silly ADD node_modules/@babel/helper-compilation-targets
+508 silly ADD node_modules/@babel/generator
+509 silly ADD node_modules/@babel/core
+510 silly ADD node_modules/@babel/compat-data
+511 silly ADD node_modules/@babel/code-frame
+512 silly ADD node_modules/@alloc/quick-lru
+513 verbose cwd D:\MiniProject\SOEMS-Major Project 1\frontend
+514 verbose os Windows_NT 10.0.26200
+515 verbose node v20.20.0
+516 verbose npm  v11.10.1
+517 notice
+517 notice New [33mminor[39m version of npm available! [33m11.10.1[39m -> [34m11.17.0[39m
+517 notice Changelog: [34mhttps://github.com/npm/cli/releases/tag/v11.17.0[39m
+517 notice To update run: [4mnpm install -g npm@11.17.0[24m
+517 notice  { force: true, [Symbol(proc-log.meta)]: true }
+518 verbose exit 0
+519 info ok

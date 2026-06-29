@@ -1,0 +1,678 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Users\freny\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.10.1
+2 info using node@v20.20.0
+3 silly config load:file:C:\Users\freny\AppData\Roaming\npm\node_modules\npm\npmrc
+4 silly config load:file:D:\MiniProject\SOEMS-Major Project 1\backend\.npmrc
+5 silly config load:file:C:\Users\freny\.npmrc
+6 silly config load:file:C:\Users\freny\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm i nodemon
+8 verbose argv "i" "nodemon"
+9 verbose logfile logs-max:10 dir:D:\MiniProject\SOEMS-Major Project 1\backend\%cd%\.npm-cache\_logs\2026-06-29T05_50_46_497Z-
+10 verbose logfile D:\MiniProject\SOEMS-Major Project 1\backend\%cd%\.npm-cache\_logs\2026-06-29T05_50_46_497Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 silly idealTree buildDeps
+14 silly fetch manifest nodemon@^3.1.11
+15 silly packumentCache full:https://registry.npmjs.org/nodemon cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/nodemon 915ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/nodemon set size:undefined disposed:false
+18 silly placeDep ROOT nodemon@3.1.14 REPLACE for: backend@1.0.0 want: ^3.1.11
+19 silly fetch manifest minimatch@^10.2.1
+20 silly packumentCache full:https://registry.npmjs.org/minimatch cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/minimatch 175ms (cache miss)
+22 silly packumentCache full:https://registry.npmjs.org/minimatch set size:undefined disposed:false
+23 silly placeDep ROOT minimatch@10.2.5 OK for: nodemon@3.1.14 want: ^10.2.1
+24 silly fetch manifest brace-expansion@^5.0.5
+25 silly packumentCache full:https://registry.npmjs.org/brace-expansion cache-miss
+26 http fetch GET 200 https://registry.npmjs.org/brace-expansion 192ms (cache miss)
+27 silly packumentCache full:https://registry.npmjs.org/brace-expansion set size:undefined disposed:false
+28 silly placeDep ROOT brace-expansion@5.0.7 OK for: minimatch@10.2.5 want: ^5.0.5
+29 silly fetch manifest balanced-match@^4.0.2
+30 silly packumentCache full:https://registry.npmjs.org/balanced-match cache-miss
+31 http fetch GET 200 https://registry.npmjs.org/balanced-match 120ms (cache miss)
+32 silly packumentCache full:https://registry.npmjs.org/balanced-match set size:undefined disposed:false
+33 silly placeDep ROOT balanced-match@4.0.4 OK for: brace-expansion@5.0.7 want: ^4.0.2
+34 silly reify mark retired [
+34 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\balanced-match'
+34 silly reify ]
+35 silly reify mark retired [
+35 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\bcryptjs',
+35 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\bcrypt',
+35 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\bcrypt.cmd',
+35 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\bcrypt.ps1'
+35 silly reify ]
+36 silly reify mark retired [
+36 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\brace-expansion'
+36 silly reify ]
+37 silly reify mark retired [
+37 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\concat-map'
+37 silly reify ]
+38 silly reify mark retired [
+38 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\minimatch'
+38 silly reify ]
+39 silly reify mark retired [
+39 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\nodemon',
+39 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\nodemon',
+39 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\nodemon.cmd',
+39 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\nodemon.ps1'
+39 silly reify ]
+40 silly reify mark retired [
+40 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\semver',
+40 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\semver',
+40 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\semver.cmd',
+40 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\semver.ps1'
+40 silly reify ]
+41 silly reify mark retired [
+41 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\touch',
+41 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\nodetouch',
+41 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\nodetouch.cmd',
+41 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\nodetouch.ps1'
+41 silly reify ]
+42 silly reify moves {
+42 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\balanced-match': 'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.balanced-match-LxmdvEMh',
+42 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\bcryptjs': 'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bcryptjs-pSMh8ODa',
+42 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\bcrypt': 'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\.bcrypt-Hrlvdc0Z',
+42 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\bcrypt.cmd': 'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\.bcrypt.cmd-gb3yIVYA',
+42 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\bcrypt.ps1': 'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\.bcrypt.ps1-I2iuTqsG',
+42 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\brace-expansion': 'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.brace-expansion-AwMOqW3g',
+42 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\concat-map': 'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.concat-map-tPEuNU1D',
+42 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\minimatch': 'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.minimatch-7eeYQWV5',
+42 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\nodemon': 'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.nodemon-Id7lizNp',
+42 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\nodemon': 'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\.nodemon-MxpOA9iX',
+42 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\nodemon.cmd': 'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\.nodemon.cmd-V7cBd9Bi',
+42 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\nodemon.ps1': 'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\.nodemon.ps1-0OTVlwUs',
+42 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\semver': 'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.semver-gFJzbobu',
+42 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\semver': 'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\.semver-kMtpROxQ',
+42 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\semver.cmd': 'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\.semver.cmd-VbXhBl7P',
+42 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\semver.ps1': 'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\.semver.ps1-iJYRtRjS',
+42 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\touch': 'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.touch-OSkfseJO',
+42 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\nodetouch': 'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\.nodetouch-ytQinP6s',
+42 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\nodetouch.cmd': 'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\.nodetouch.cmd-pDqKrmaj',
+42 silly reify   'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\nodetouch.ps1': 'D:\\MiniProject\\SOEMS-Major Project 1\\backend\\node_modules\\.bin\\.nodetouch.ps1-ken4rwi1'
+42 silly reify }
+43 silly audit bulk request {
+43 silly audit   '@google/generative-ai': [ '0.24.1' ],
+43 silly audit   '@mongodb-js/saslprep': [ '1.4.5' ],
+43 silly audit   '@types/webidl-conversions': [ '7.0.3' ],
+43 silly audit   '@types/whatwg-url': [ '13.0.0' ],
+43 silly audit   accepts: [ '2.0.0' ],
+43 silly audit   anymatch: [ '3.1.3' ],
+43 silly audit   asynckit: [ '0.4.0' ],
+43 silly audit   axios: [ '1.14.0' ],
+43 silly audit   bcryptjs: [ '3.0.3' ],
+43 silly audit   'binary-extensions': [ '2.3.0' ],
+43 silly audit   'body-parser': [ '2.2.2' ],
+43 silly audit   braces: [ '3.0.3' ],
+43 silly audit   bson: [ '7.1.1' ],
+43 silly audit   'buffer-equal-constant-time': [ '1.0.1' ],
+43 silly audit   bytes: [ '3.1.2' ],
+43 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+43 silly audit   'call-bound': [ '1.0.4' ],
+43 silly audit   chokidar: [ '3.6.0' ],
+43 silly audit   'combined-stream': [ '1.0.8' ],
+43 silly audit   'content-disposition': [ '1.0.1' ],
+43 silly audit   'content-type': [ '1.0.5' ],
+43 silly audit   cookie: [ '0.7.2' ],
+43 silly audit   'cookie-signature': [ '1.2.2' ],
+43 silly audit   cors: [ '2.8.6' ],
+43 silly audit   debug: [ '4.4.3' ],
+43 silly audit   'delayed-stream': [ '1.0.0' ],
+43 silly audit   depd: [ '2.0.0' ],
+43 silly audit   dotenv: [ '17.2.3' ],
+43 silly audit   'dunder-proto': [ '1.0.1' ],
+43 silly audit   'ecdsa-sig-formatter': [ '1.0.11' ],
+43 silly audit   'ee-first': [ '1.1.1' ],
+43 silly audit   encodeurl: [ '2.0.0' ],
+43 silly audit   'es-define-property': [ '1.0.1' ],
+43 silly audit   'es-errors': [ '1.3.0' ],
+43 silly audit   'es-object-atoms': [ '1.1.1' ],
+43 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+43 silly audit   'escape-html': [ '1.0.3' ],
+43 silly audit   etag: [ '1.8.1' ],
+43 silly audit   express: [ '5.2.1' ],
+43 silly audit   'fill-range': [ '7.1.1' ],
+43 silly audit   finalhandler: [ '2.1.1' ],
+43 silly audit   'follow-redirects': [ '1.15.11' ],
+43 silly audit   'form-data': [ '4.0.5' ],
+43 silly audit   'mime-db': [ '1.52.0', '1.54.0' ],
+43 silly audit   'mime-types': [ '2.1.35', '3.0.2' ],
+43 silly audit   forwarded: [ '0.2.0' ],
+43 silly audit   fresh: [ '2.0.0' ],
+43 silly audit   fsevents: [ '2.3.3' ],
+43 silly audit   'function-bind': [ '1.1.2' ],
+43 silly audit   'get-intrinsic': [ '1.3.0' ],
+43 silly audit   'get-proto': [ '1.0.1' ],
+43 silly audit   'glob-parent': [ '5.1.2' ],
+43 silly audit   gopd: [ '1.2.0' ],
+43 silly audit   'has-flag': [ '3.0.0' ],
+43 silly audit   'has-symbols': [ '1.1.0' ],
+43 silly audit   'has-tostringtag': [ '1.0.2' ],
+43 silly audit   hasown: [ '2.0.2' ],
+43 silly audit   'http-errors': [ '2.0.1' ],
+43 silly audit   'iconv-lite': [ '0.7.2' ],
+43 silly audit   'ignore-by-default': [ '1.0.1' ],
+43 silly audit   inherits: [ '2.0.4' ],
+43 silly audit   'ipaddr.js': [ '1.9.1' ],
+43 silly audit   'is-binary-path': [ '2.1.0' ],
+43 silly audit   'is-extglob': [ '2.1.1' ],
+43 silly audit   'is-glob': [ '4.0.3' ],
+43 silly audit   'is-number': [ '7.0.0' ],
+43 silly audit   'is-promise': [ '4.0.0' ],
+43 silly audit   jsonwebtoken: [ '9.0.3' ],
+43 silly audit   jwa: [ '2.0.1' ],
+43 silly audit   jws: [ '4.0.1' ],
+43 silly audit   kareem: [ '3.0.0' ],
+43 silly audit   'lodash.includes': [ '4.3.0' ],
+43 silly audit   'lodash.isboolean': [ '3.0.3' ],
+43 silly audit   'lodash.isinteger': [ '4.0.4' ],
+43 silly audit   'lodash.isnumber': [ '3.0.3' ],
+43 silly audit   'lodash.isplainobject': [ '4.0.6' ],
+43 silly audit   'lodash.isstring': [ '4.0.1' ],
+43 silly audit   'lodash.once': [ '4.1.1' ],
+43 silly audit   'math-intrinsics': [ '1.1.0' ],
+43 silly audit   'media-typer': [ '1.1.0' ],
+43 silly audit   'memory-pager': [ '1.5.0' ],
+43 silly audit   'merge-descriptors': [ '2.0.0' ],
+43 silly audit   mongodb: [ '7.0.0' ],
+43 silly audit   'mongodb-connection-string-url': [ '7.0.0' ],
+43 silly audit   mongoose: [ '9.1.5' ],
+43 silly audit   mpath: [ '0.9.0' ],
+43 silly audit   mquery: [ '6.0.0' ],
+43 silly audit   ms: [ '2.1.3' ],
+43 silly audit   negotiator: [ '1.0.0' ],
+43 silly audit   nodemailer: [ '7.0.12' ],
+43 silly audit   'normalize-path': [ '3.0.0' ],
+43 silly audit   'object-assign': [ '4.1.1' ],
+43 silly audit   'object-inspect': [ '1.13.4' ],
+43 silly audit   'on-finished': [ '2.4.1' ],
+43 silly audit   once: [ '1.4.0' ],
+43 silly audit   parseurl: [ '1.3.3' ],
+43 silly audit   'path-to-regexp': [ '8.3.0' ],
+43 silly audit   pg: [ '8.17.2' ],
+43 silly audit   'pg-cloudflare': [ '1.3.0' ],
+43 silly audit   'pg-connection-string': [ '2.10.1' ],
+43 silly audit   'pg-int8': [ '1.0.1' ],
+43 silly audit   'pg-pool': [ '3.11.0' ],
+43 silly audit   'pg-protocol': [ '1.11.0' ],
+43 silly audit   'pg-types': [ '2.2.0' ],
+43 silly audit   pgpass: [ '1.0.5' ],
+43 silly audit   picomatch: [ '2.3.1' ],
+43 silly audit   'postgres-array': [ '2.0.0' ],
+43 silly audit   'postgres-bytea': [ '1.0.1' ],
+43 silly audit   'postgres-date': [ '1.0.7' ],
+43 silly audit   'postgres-interval': [ '1.2.0' ],
+43 silly audit   'proxy-addr': [ '2.0.7' ],
+43 silly audit   'proxy-from-env': [ '2.1.0' ],
+43 silly audit   'pstree.remy': [ '1.1.8' ],
+43 silly audit   punycode: [ '2.3.1' ],
+43 silly audit   qs: [ '6.14.1' ],
+43 silly audit   'range-parser': [ '1.2.1' ],
+43 silly audit   'raw-body': [ '3.0.2' ],
+43 silly audit   razorpay: [ '2.9.6' ],
+43 silly audit   readdirp: [ '3.6.0' ],
+43 silly audit   router: [ '2.2.0' ],
+43 silly audit   'safe-buffer': [ '5.2.1' ],
+43 silly audit   'safer-buffer': [ '2.1.2' ],
+43 silly audit   semver: [ '7.7.3' ],
+43 silly audit   send: [ '1.2.1' ],
+43 silly audit   'serve-static': [ '2.2.1' ],
+43 silly audit   setprototypeof: [ '1.2.0' ],
+43 silly audit   'side-channel': [ '1.1.0' ],
+43 silly audit   'side-channel-list': [ '1.0.0' ],
+43 silly audit   'side-channel-map': [ '1.0.1' ],
+43 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+43 silly audit   sift: [ '17.1.3' ],
+43 silly audit   'simple-update-notifier': [ '2.0.0' ],
+43 silly audit   'sparse-bitfield': [ '3.0.3' ],
+43 silly audit   split2: [ '4.2.0' ],
+43 silly audit   statuses: [ '2.0.2' ],
+43 silly audit   'supports-color': [ '5.5.0' ],
+43 silly audit   'to-regex-range': [ '5.0.1' ],
+43 silly audit   toidentifier: [ '1.0.1' ],
+43 silly audit   touch: [ '3.1.1' ],
+43 silly audit   tr46: [ '5.1.1' ],
+43 silly audit   'type-is': [ '2.0.1' ],
+43 silly audit   undefsafe: [ '2.0.5' ],
+43 silly audit   unpipe: [ '1.0.0' ],
+43 silly audit   vary: [ '1.1.2' ],
+43 silly audit   'webidl-conversions': [ '7.0.0' ],
+43 silly audit   'whatwg-url': [ '14.2.0' ],
+43 silly audit   wrappy: [ '1.0.2' ],
+43 silly audit   xtend: [ '4.0.2' ],
+43 silly audit   nodemon: [ '3.1.14' ],
+43 silly audit   minimatch: [ '10.2.5' ],
+43 silly audit   'brace-expansion': [ '5.0.7' ],
+43 silly audit   'balanced-match': [ '4.0.4' ]
+43 silly audit }
+44 http cache touch@https://registry.npmjs.org/touch/-/touch-3.1.1.tgz 1ms (cache hit)
+45 http cache semver@https://registry.npmjs.org/semver/-/semver-7.7.3.tgz 0ms (cache hit)
+46 http cache nodemon@https://registry.npmjs.org/nodemon/-/nodemon-3.1.14.tgz 0ms (cache hit)
+47 http cache minimatch@https://registry.npmjs.org/minimatch/-/minimatch-10.2.5.tgz 0ms (cache hit)
+48 silly tarball no local data for nodemon@https://registry.npmjs.org/nodemon/-/nodemon-3.1.14.tgz. Extracting by manifest.
+49 silly tarball no local data for minimatch@https://registry.npmjs.org/minimatch/-/minimatch-10.2.5.tgz. Extracting by manifest.
+50 http cache bcryptjs@https://registry.npmjs.org/bcryptjs/-/bcryptjs-3.0.3.tgz 1ms (cache hit)
+51 http cache balanced-match@https://registry.npmjs.org/balanced-match/-/balanced-match-4.0.4.tgz 0ms (cache hit)
+52 http cache brace-expansion@https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.7.tgz 0ms (cache hit)
+53 silly tarball no local data for balanced-match@https://registry.npmjs.org/balanced-match/-/balanced-match-4.0.4.tgz. Extracting by manifest.
+54 silly tarball no local data for brace-expansion@https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.7.tgz. Extracting by manifest.
+55 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 387ms
+56 silly audit report {
+56 silly audit report   axios: [
+56 silly audit report     {
+56 silly audit report       id: 1118607,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-q8qp-cvcw-x6jj',
+56 silly audit report       title: 'Axios has prototype pollution read-side gadgets in HTTP adapter that allow credential injection and request hijacking',
+56 silly audit report       severity: 'high',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.2',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1119404,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-fvcv-3m26-pcqx',
+56 silly audit report       title: 'Axios has Unrestricted Cloud Metadata Exfiltration via Header Injection Chain',
+56 silly audit report       severity: 'moderate',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.0',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1119667,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-pjwm-pj3p-43mv',
+56 silly audit report       title: "axios's shouldBypassProxy does not recognize IPv4-mapped IPv6 addresses, allowing NO_PROXY bypass (incomplete fix for CVE-2025-62718)",
+56 silly audit report       severity: 'high',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.16.0',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1120125,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-62hf-57xw-28j9',
+56 silly audit report       title: 'Axios: unbounded recursion in toFormData causes DoS via deeply nested request data',
+56 silly audit report       severity: 'moderate',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1120547,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-hfxv-24rg-xrqf',
+56 silly audit report       title: 'Axios: Regular Expression Denial of Service (ReDoS) via Cookie Name Injection',
+56 silly audit report       severity: 'high',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.16.0',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1120643,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-777c-7fjr-54vf',
+56 silly audit report       title: 'Allocation of Resources Without Limits or Throttling in Axios',
+56 silly audit report       severity: 'high',
+56 silly audit report       vulnerable_versions: '>=1.7.0 <1.16.0',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1120645,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-p92q-9vqr-4j8v',
+56 silly audit report       title: 'Axios: Proxy-Authorization Credential Leak to Origin Server Across HTTP-to-HTTPS Redirect in Axios Node.js HTTP Adapter',
+56 silly audit report       severity: 'high',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.16.0',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1120647,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-j5f8-grm9-p9fc',
+56 silly audit report       title: 'Axios: Proxy-Authorization header leaks to redirect target when proxy is re-evaluated to direct connection',
+56 silly audit report       severity: 'high',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.16.0',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1120649,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-3g43-6gmg-66jw',
+56 silly audit report       title: 'axios Vulnerable to Credential Theft and Response Hijacking via Prototype Pollution Gadget in Config Merge',
+56 silly audit report       severity: 'high',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.2',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1120650,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-35jp-ww65-95wh',
+56 silly audit report       title: 'axios Vulnerable to Full Man-in-the-Middle via Prototype Pollution Gadget in `config.proxy`',
+56 silly audit report       severity: 'high',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.16.0',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1120652,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-898c-q2cr-xwhg',
+56 silly audit report       title: 'axios has DoS & Header Injection via Prototype Pollution Read-Side Gadgets in axios merge functions',
+56 silly audit report       severity: 'moderate',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.16.0',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1116673,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-3p68-rc4w-qgx5',
+56 silly audit report       title: 'Axios has a NO_PROXY Hostname Normalization Bypass that Leads to SSRF',
+56 silly audit report       severity: 'moderate',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.0',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1117574,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-w9j2-pvgh-6h63',
+56 silly audit report       title: 'Axios: Authentication Bypass via Prototype Pollution Gadget in `validateStatus` Merge Strategy',
+56 silly audit report       severity: 'moderate',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1117576,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-pmwg-cvhr-8vh7',
+56 silly audit report       title: 'Axios: Incomplete Fix for CVE-2025-62718 — NO_PROXY Protection Bypassed via RFC 1122 Loopback Subnet (127.0.0.0/8) in Axios 1.15.0',
+56 silly audit report       severity: 'high',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1117577,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-3w6x-2g7m-8v23',
+56 silly audit report       title: 'Axios: Invisible JSON Response Tampering via Prototype Pollution Gadget in `parseReviver`',
+56 silly audit report       severity: 'moderate',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.2',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1117580,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-xhjh-pmcv-23jw',
+56 silly audit report       title: 'Axios: Null Byte Injection via Reverse-Encoding in AxiosURLSearchParams',
+56 silly audit report       severity: 'low',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1117581,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-445q-vr5w-6q77',
+56 silly audit report       title: 'Axios: CRLF Injection in multipart/form-data body via unsanitized blob.type in formDataToStream',
+56 silly audit report       severity: 'moderate',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1117583,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-m7pr-hjqh-92cm',
+56 silly audit report       title: 'Axios: no_proxy bypass via IP alias allows SSRF',
+56 silly audit report       severity: 'moderate',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1117587,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-5c9x-8gcm-mpgx',
+56 silly audit report       title: "Axios' HTTP adapter-streamed uploads bypass maxBodyLength when maxRedirects: 0",
+56 silly audit report       severity: 'moderate',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1117589,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-vf2m-468p-8v99',
+56 silly audit report       title: 'Axios: HTTP adapter streamed responses bypass maxContentLength',
+56 silly audit report       severity: 'moderate',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1117591,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-pf86-5x62-jrwf',
+56 silly audit report       title: 'Axios: Prototype Pollution Gadgets - Response Tampering, Data Exfiltration, and Request Hijacking',
+56 silly audit report       severity: 'high',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1117593,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-6chq-wfr3-2hj9',
+56 silly audit report       title: 'Axios: Header Injection via Prototype Pollution',
+56 silly audit report       severity: 'high',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1117595,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-xx6v-rp6x-q39c',
+56 silly audit report       title: 'Axios: XSRF Token Cross-Origin Leakage via Prototype Pollution Gadget in `withXSRFToken` Boolean Coercion',
+56 silly audit report       severity: 'moderate',
+56 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     }
+56 silly audit report   ],
+56 silly audit report   'follow-redirects': [
+56 silly audit report     {
+56 silly audit report       id: 1116560,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-r4q5-vmmm-2653',
+56 silly audit report       title: 'follow-redirects leaks Custom Authentication Headers to Cross-Domain Redirect Targets',
+56 silly audit report       severity: 'moderate',
+56 silly audit report       vulnerable_versions: '<=1.15.11',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     }
+56 silly audit report   ],
+56 silly audit report   'form-data': [
+56 silly audit report     {
+56 silly audit report       id: 1120743,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-hmw2-7cc7-3qxx',
+56 silly audit report       title: 'form-data: CRLF injection in form-data via unescaped multipart field names and filenames',
+56 silly audit report       severity: 'high',
+56 silly audit report       vulnerable_versions: '>=4.0.0 <4.0.6',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     }
+56 silly audit report   ],
+56 silly audit report   mongoose: [
+56 silly audit report     {
+56 silly audit report       id: 1118996,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-wpg9-53fq-2r8h',
+56 silly audit report       title: "Mongoose's Improper Sanitization of $nor in sanitizeFilter May Allow NoSQL Injection",
+56 silly audit report       severity: 'high',
+56 silly audit report       vulnerable_versions: '>=9.0.0 <=9.1.5',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     }
+56 silly audit report   ],
+56 silly audit report   nodemailer: [
+56 silly audit report     {
+56 silly audit report       id: 1120795,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-268h-hp4c-crq3',
+56 silly audit report       title: 'Nodemailer: CRLF injection in Nodemailer List-* header comments allows arbitrary message header injection',
+56 silly audit report       severity: 'moderate',
+56 silly audit report       vulnerable_versions: '<=8.0.8',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1120796,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-wqvq-jvpq-h66f',
+56 silly audit report       title: 'Nodemailer jsonTransport bypasses disableFileAccess and disableUrlAccess during message normalization',
+56 silly audit report       severity: 'moderate',
+56 silly audit report       vulnerable_versions: '<=8.0.8',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1120797,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-r7g4-qg5f-qqm2',
+56 silly audit report       title: 'Nodemailer: Improper TLS Certificate Validation in OAuth2 Token Fetch Enables Credential Interception',
+56 silly audit report       severity: 'moderate',
+56 silly audit report       vulnerable_versions: '<=8.0.7',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1121191,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-p6gq-j5cr-w38f',
+56 silly audit report       title: 'Nodemailer: Message-level raw option bypasses disableFileAccess/disableUrlAccess, enabling arbitrary file read and full-response SSRF in the delivered message',
+56 silly audit report       severity: 'high',
+56 silly audit report       vulnerable_versions: '<=9.0.0',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1115470,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-c7w3-x93f-qmm8',
+56 silly audit report       title: 'Nodemailer has SMTP command injection due to unsanitized `envelope.size` parameter',
+56 silly audit report       severity: 'low',
+56 silly audit report       vulnerable_versions: '<8.0.4',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1116270,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-vvjj-xcjg-gr5g',
+56 silly audit report       title: 'Nodemailer Vulnerable to SMTP Command Injection via CRLF in Transport name Option (EHLO/HELO) ',
+56 silly audit report       severity: 'moderate',
+56 silly audit report       vulnerable_versions: '<=8.0.4',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     }
+56 silly audit report   ],
+56 silly audit report   'path-to-regexp': [
+56 silly audit report     {
+56 silly audit report       id: 1115573,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-j3q9-mxjg-w52f',
+56 silly audit report       title: 'path-to-regexp vulnerable to Denial of Service via sequential optional groups',
+56 silly audit report       severity: 'high',
+56 silly audit report       vulnerable_versions: '>=8.0.0 <8.4.0',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1115582,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-27v5-c462-wpq7',
+56 silly audit report       title: 'path-to-regexp vulnerable to Regular Expression Denial of Service via multiple wildcards',
+56 silly audit report       severity: 'moderate',
+56 silly audit report       vulnerable_versions: '>=8.0.0 <8.4.0',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     }
+56 silly audit report   ],
+56 silly audit report   picomatch: [
+56 silly audit report     {
+56 silly audit report       id: 1115549,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-3v7f-55p6-f55p',
+56 silly audit report       title: 'Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching',
+56 silly audit report       severity: 'moderate',
+56 silly audit report       vulnerable_versions: '<2.3.2',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1115552,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-c2c7-rcm5-vvqj',
+56 silly audit report       title: 'Picomatch has a ReDoS vulnerability via extglob quantifiers',
+56 silly audit report       severity: 'high',
+56 silly audit report       vulnerable_versions: '<2.3.2',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     }
+56 silly audit report   ],
+56 silly audit report   qs: [
+56 silly audit report     {
+56 silly audit report       id: 1119502,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-q8mj-m7cp-5q26',
+56 silly audit report       title: 'qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined entries in comma-format arrays when encodeValuesOnly is set',
+56 silly audit report       severity: 'moderate',
+56 silly audit report       vulnerable_versions: '>=6.11.1 <=6.15.1',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     },
+56 silly audit report     {
+56 silly audit report       id: 1113161,
+56 silly audit report       url: 'https://github.com/advisories/GHSA-w7fw-mjwx-w883',
+56 silly audit report       title: "qs's arrayLimit bypass in comma parsing allows denial of service",
+56 silly audit report       severity: 'low',
+56 silly audit report       vulnerable_versions: '>=6.7.0 <=6.14.1',
+56 silly audit report       cwe: [Array],
+56 silly audit report       cvss: [Object]
+56 silly audit report     }
+56 silly audit report   ]
+56 silly audit report }
+57 silly packumentCache corgi:https://registry.npmjs.org/axios cache-miss
+58 silly packumentCache corgi:https://registry.npmjs.org/follow-redirects cache-miss
+59 silly packumentCache corgi:https://registry.npmjs.org/form-data cache-miss
+60 silly packumentCache corgi:https://registry.npmjs.org/mongoose cache-miss
+61 silly packumentCache corgi:https://registry.npmjs.org/nodemailer cache-miss
+62 silly packumentCache corgi:https://registry.npmjs.org/path-to-regexp cache-miss
+63 silly packumentCache corgi:https://registry.npmjs.org/picomatch cache-miss
+64 silly packumentCache corgi:https://registry.npmjs.org/qs cache-miss
+65 http cache https://registry.npmjs.org/form-data 246ms (cache hit)
+66 silly packumentCache corgi:https://registry.npmjs.org/form-data set size:55002 disposed:false
+67 http cache https://registry.npmjs.org/follow-redirects 257ms (cache hit)
+68 silly packumentCache corgi:https://registry.npmjs.org/follow-redirects set size:88479 disposed:false
+69 http cache https://registry.npmjs.org/path-to-regexp 252ms (cache hit)
+70 silly packumentCache corgi:https://registry.npmjs.org/path-to-regexp set size:66575 disposed:false
+71 http cache https://registry.npmjs.org/axios 287ms (cache hit)
+72 silly packumentCache corgi:https://registry.npmjs.org/axios set size:297980 disposed:false
+73 http cache https://registry.npmjs.org/picomatch 333ms (cache hit)
+74 silly packumentCache corgi:https://registry.npmjs.org/picomatch set size:44414 disposed:false
+75 http cache https://registry.npmjs.org/qs 339ms (cache hit)
+76 silly packumentCache corgi:https://registry.npmjs.org/qs set size:148003 disposed:false
+77 http cache https://registry.npmjs.org/nodemailer 363ms (cache hit)
+78 silly packumentCache corgi:https://registry.npmjs.org/nodemailer set size:317763 disposed:false
+79 http cache https://registry.npmjs.org/mongoose 418ms (cache hit)
+80 silly packumentCache corgi:https://registry.npmjs.org/mongoose set size:1628818 disposed:false
+81 silly packumentCache corgi:https://registry.npmjs.org/razorpay cache-miss
+82 http cache https://registry.npmjs.org/razorpay 64ms (cache hit)
+83 silly packumentCache corgi:https://registry.npmjs.org/razorpay set size:43519 disposed:false
+84 silly packumentCache corgi:https://registry.npmjs.org/router cache-miss
+85 http cache https://registry.npmjs.org/router 21ms (cache hit)
+86 silly packumentCache corgi:https://registry.npmjs.org/router set size:49911 disposed:false
+87 silly packumentCache corgi:https://registry.npmjs.org/anymatch cache-miss
+88 silly packumentCache corgi:https://registry.npmjs.org/readdirp cache-miss
+89 http fetch GET 200 https://registry.npmjs.org/balanced-match/-/balanced-match-4.0.4.tgz 1099ms (cache miss)
+90 http fetch GET 200 https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.7.tgz 1102ms (cache miss)
+91 http cache https://registry.npmjs.org/anymatch 43ms (cache hit)
+92 silly packumentCache corgi:https://registry.npmjs.org/anymatch set size:18345 disposed:false
+93 http cache https://registry.npmjs.org/readdirp 44ms (cache hit)
+94 silly packumentCache corgi:https://registry.npmjs.org/readdirp set size:47123 disposed:false
+95 silly packumentCache corgi:https://registry.npmjs.org/body-parser cache-miss
+96 silly packumentCache corgi:https://registry.npmjs.org/express cache-miss
+97 http cache https://registry.npmjs.org/body-parser 44ms (cache hit)
+98 silly packumentCache corgi:https://registry.npmjs.org/body-parser set size:80054 disposed:false
+99 http fetch GET 200 https://registry.npmjs.org/nodemon/-/nodemon-3.1.14.tgz 1302ms (cache miss)
+100 http cache https://registry.npmjs.org/express 135ms (cache hit)
+101 silly packumentCache corgi:https://registry.npmjs.org/express set size:339376 disposed:false
+102 http fetch GET 200 https://registry.npmjs.org/minimatch/-/minimatch-10.2.5.tgz 1362ms (cache miss)
+103 silly CHANGE node_modules/touch
+104 silly CHANGE node_modules/semver
+105 silly CHANGE node_modules/nodemon
+106 silly CHANGE node_modules/minimatch
+107 silly REMOVE node_modules/concat-map
+108 silly CHANGE node_modules/brace-expansion
+109 silly CHANGE node_modules/bcryptjs
+110 silly CHANGE node_modules/balanced-match
+111 verbose cwd D:\MiniProject\SOEMS-Major Project 1\backend
+112 verbose os Windows_NT 10.0.26200
+113 verbose node v20.20.0
+114 verbose npm  v11.10.1
+115 verbose exit 0
+116 info ok

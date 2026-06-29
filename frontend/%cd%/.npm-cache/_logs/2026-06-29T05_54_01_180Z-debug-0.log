@@ -1,0 +1,19 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Users\freny\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.10.1
+2 info using node@v20.20.0
+3 silly config load:file:C:\Users\freny\AppData\Roaming\npm\node_modules\npm\npmrc
+4 silly config load:file:d:\MiniProject\SOEMS-Major Project 1\frontend\.npmrc
+5 silly config load:file:C:\Users\freny\.npmrc
+6 silly config load:file:C:\Users\freny\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm ls @vitejs/plugin-react
+8 verbose argv "ls" "--json" "--depth" "0" "--" "@vitejs/plugin-react"
+9 verbose logfile logs-max:10 dir:d:\MiniProject\SOEMS-Major Project 1\frontend\%cd%\.npm-cache\_logs\2026-06-29T05_54_01_180Z-
+10 verbose logfile d:\MiniProject\SOEMS-Major Project 1\frontend\%cd%\.npm-cache\_logs\2026-06-29T05_54_01_180Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 verbose cwd d:\MiniProject\SOEMS-Major Project 1\frontend
+14 verbose os Windows_NT 10.0.26200
+15 verbose node v20.20.0
+16 verbose npm  v11.10.1
+17 verbose exit 0
+18 info ok
